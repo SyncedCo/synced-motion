@@ -1,7 +1,7 @@
 {
   "name": "@syncedco/motion",
   "version": "0.2.0",
-  "description": "Accessible, framework-neutral scroll and interaction animation for the web. Sixty validated GSAP recipes with reduced-motion, no-JS and cleanup behaviour built into the contract, plus a CLI, MCP server and agent skill. Pairs with Synced Flow; works with any CSS.",
+  "description": "Accessible, framework-neutral scroll and interaction animation for the web. Seventy validated GSAP recipes with reduced-motion, no-JS and cleanup behaviour built into the contract, plus a CLI, MCP server and agent skill. Pairs with Synced Flow; works with any CSS.",
   "type": "module",
   "author": "Scott Mackey",
   "homepage": "https://syncedco.github.io/synced-motion/",
@@ -36,7 +36,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "synced-motion": "./bin/synced-motion.mjs"
+    "synced-motion": "bin/synced-motion.mjs"
   },
   "exports": {
     ".": {
@@ -111,7 +111,7 @@
     "docs:check": "node scripts/build-docs.mjs --check",
     "gallery:build": "vite build --config example/gallery/vite.config.js",
     "check": "npm run flow:check && npm run flow:lint && npm run flow:doctor && npm run units:check && npm run test && npm run build && npm run types:check && npm run size:check && npm run docs:check && npm run motion:validate && npm run motion:doctor && npm run mcp:check",
-    "pack:check": "npm pack --dry-run"
+    "pack:check": "node scripts/check-package.mjs"
   },
   "keywords": [
     "animation",

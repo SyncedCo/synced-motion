@@ -7,7 +7,7 @@
 
 ## Using it
 
-- [Recipe reference](RECIPE-REFERENCE.md) — all sixty recipes with their slots,
+- [Recipe reference](RECIPE-REFERENCE.md) — all seventy recipes with their slots,
   parameters and fallbacks. Generated from the registry.
 - [Declarative attribute API](ATTRIBUTE-API.md) — hand-written guide to the
   common recipes and the reasoning behind each contract.

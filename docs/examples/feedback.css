@@ -1,0 +1,43 @@
+[data-motion-focus-zoom].detail {
+  transform: scale(2.2);
+}
+dialog[data-motion-drawer-slide] {
+  margin: 0 0 0 auto;
+  inline-size: min(18rem, 80%);
+  block-size: 100%;
+  background: #112436;
+  color: #fff;
+  border: 0;
+  padding: 1.5rem;
+}
+[data-motion-success-burst] {
+  display: grid;
+  position: relative;
+  place-items: center;
+  gap: 1rem;
+  overflow: clip;
+  padding-block: 3rem;
+}
+[data-motion-check],
+[data-motion-total],
+[data-motion-quantity],
+[data-motion-metric] {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+[data-motion-particle] {
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  opacity: 0;
+  color: orange;
+  pointer-events: none;
+}
+[data-motion-key] {
+  padding: 1rem;
+}
+[data-motion-demo] {
+  display: block;
+  margin: 1rem auto;
+}

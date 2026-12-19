@@ -2,7 +2,7 @@
 # Recipe reference
 
 Every registered recipe, generated from the catalog so it cannot drift from the
-code. 60 recipes across 12 families.
+code. 70 recipes across 14 families.
 
 Selectors are shown with the documented `data-motion-` prefix. The original
 `data-motion-` names remain fully supported.
@@ -22,6 +22,8 @@ script or an agent, use `npx synced-motion catalog --json`.
 - [FLIP and layout](#flip-and-layout)
 - [SVG, path and morph](#svg-path-and-morph)
 - [Page load and routing](#page-load-and-routing)
+- [Illustrated scenes](#illustrated-scenes)
+- [Interface feedback](#interface-feedback)
 
 ## Reveals and entrances
 
@@ -1355,4 +1357,262 @@ _No parameters._
 
 ```bash
 npx synced-motion add route-scroll-restore
+```
+
+## Illustrated scenes
+
+### `path-launch`
+
+Trace an SVG route while a vehicle follows the curve. Launch an illustration with a moving trail and a burst of stars.
+
+> **Needs MotionPathPlugin, DrawSVGPlugin.** Import from `@syncedco/motion/full`, or pass the plugin through `dependencies`.
+
+- **Root:** `[data-motion-path-launch]`
+- **Triggers:** `load`, `click`, `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `core` | `[data-motion-core]` | required | one |
+| `ring` | `[data-motion-ring]` | required | one |
+| `sparks` | `[data-motion-spark]` | required | many |
+| `trail` | `[data-motion-trail]` | required | one |
+| `path` | `[data-motion-path]` | required | one |
+| `vehicle` | `[data-motion-vehicle]` | required | one |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add path-launch
+```
+
+### `disc-spin`
+
+Slide a cover aside while the disc rotates and settles. Preview a record or reveal a circular object in its sleeve.
+
+- **Root:** `[data-motion-disc-spin]`
+- **Triggers:** `load`, `click`, `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `cover` | `[data-motion-cover]` | required | one |
+| `disc` | `[data-motion-disc]` | required | one |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add disc-spin
+```
+
+### `layered-sunrise`
+
+Lift the sun past layered hills and animate the sky colours. Animate a landscape with a reversible change of light.
+
+- **Root:** `[data-motion-layered-sunrise]`
+- **Triggers:** `load`, `click`, `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `sun` | `[data-motion-depth="1"]` | required | one |
+| `ridge` | `[data-motion-depth="2"]` | required | one |
+| `foreground` | `[data-motion-depth="3"]` | required | one |
+| `stops` | `[data-motion-light]` | required | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add layered-sunrise
+```
+
+### `chart-redraw`
+
+Draw a trend line, lift the area fill and count up formatted totals. Refresh a report after the selected time period changes.
+
+> **Needs DrawSVGPlugin.** Import from `@syncedco/motion/full`, or pass the plugin through `dependencies`.
+
+- **Root:** `[data-motion-chart-redraw]`
+- **Triggers:** `load`, `click`, `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `line` | `[data-motion-line]` | required | one |
+| `fill` | `[data-motion-fill]` | required | one |
+| `metrics` | `[data-motion-metric]` | required | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add chart-redraw
+```
+
+### `shutter-reveal`
+
+Open staggered strips around a moving image and reveal its controls. Introduce a product or a room with an animated wipe.
+
+- **Root:** `[data-motion-shutter-reveal]`
+- **Triggers:** `load`, `click`, `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `strips` | `[data-motion-strip]` | required | many |
+| `image` | `[data-motion-image]` | required | one |
+| `mark` | `[data-motion-mark]` | optional | one |
+| `details` | `[data-motion-detail]` | optional | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add shutter-reveal
+```
+
+## Interface feedback
+
+### `drawer-slide`
+
+Slide a native dialog in and out with staged content and optional image transfer. Open a basket, quick view or navigation drawer while retaining native focus and Escape.
+
+- **Root:** `[data-motion-drawer-slide]`
+- **Triggers:** `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `close` | `[data-motion-close]` | optional | one |
+| `heading` | `[data-motion-heading]` | optional | one |
+| `parts` | `[data-motion-part]` | optional | many |
+| `media` | `[data-motion-photo]` | optional | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add drawer-slide
+```
+
+### `amount-pulse`
+
+Emphasise a new total and the quantity that changed. Confirm a basket update without moving keyboard focus.
+
+- **Root:** `[data-motion-amount-pulse]`
+- **Triggers:** `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `total` | `[data-motion-total]` | required | one |
+| `quantities` | `[data-motion-quantity]` | optional | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add amount-pulse
+```
+
+### `success-burst`
+
+Pop a check mark and scatter decorative particles around a confirmation. Celebrate completion while keeping the status readable.
+
+- **Root:** `[data-motion-success-burst]`
+- **Triggers:** `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `mark` | `[data-motion-check]` | required | one |
+| `caption` | `[data-motion-caption]` | required | one |
+| `particles` | `[data-motion-particle]` | required | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add success-burst
+```
+
+### `focus-zoom`
+
+Interpolate from the previous image transform to a new CSS focal point. Inspect a product detail and return to the full view.
+
+- **Root:** `[data-motion-focus-zoom]`
+- **Triggers:** `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+_The root element is the only target._
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add focus-zoom
+```
+
+### `layout-reflow`
+
+Move filtered items with FLIP or reposition ranked rows using stable keys. Show the result of an application-owned sort or filter.
+
+> **Needs Flip.** Import from `@syncedco/motion/full`, or pass the plugin through `dependencies`.
+
+- **Root:** `[data-motion-layout-reflow]`
+- **Triggers:** `state`
+- **Performance:** medium
+- **Reduced motion:** final — Preserve the authored readable final state.
+- **Without JavaScript:** Content and controls remain available in their authored final state.
+- **Accessibility:** Motion does not change document order; interactive semantics remain native.
+
+| Slot | Selector | Required | Count |
+| --- | --- | --- | --- |
+| `items` | `[data-motion-key]` | required | many |
+
+| Parameter | Type | Default | Range |
+| --- | --- | --- | --- |
+| `speed` | number | `1` | 0.25 to 3 |
+
+```bash
+npx synced-motion add layout-reflow
 ```

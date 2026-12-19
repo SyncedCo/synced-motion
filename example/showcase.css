@@ -280,3 +280,11 @@ button { color: inherit; }
   .story--editorial .chapter-list { margin-inline: calc(var(--sf-gutter) * -1); }
 }
 }
+
+/* Keep the last example readable with reduced motion or scripting disabled. */
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  .media-expand { block-size: auto; }
+  .media-expand__sticky { block-size: clamp(16rem, 48svh, 34rem); position: relative; }
+  .media-expand__labels, .media-expand__prompt { display: none; }
+  .media-expand__frame figcaption { font-size: clamp(1rem, 4vi, 2.25rem); }
+}

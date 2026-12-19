@@ -81,8 +81,8 @@ jobs:
 
       - run: npm run test:browser
 
-      - name: Verify the published tarball
-        run: npm pack --dry-run
+      - name: Pack and verify a clean consumer install
+        run: npm run pack:check -- --out "$RUNNER_TEMP/motion-package"
 
       # Provenance is attached automatically under trusted publishing.
-      - run: npm publish --access public
+      - run: npm publish "$RUNNER_TEMP/motion-package/"*.tgz --access public

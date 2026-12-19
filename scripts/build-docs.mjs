@@ -21,6 +21,8 @@ const FAMILY_TITLES = {
   'flip-layout': 'FLIP and layout',
   'svg-path-morph': 'SVG, path and morph',
   'page-load-route': 'Page load and routing',
+  'illustrated-scenes': 'Illustrated scenes',
+  'interface-feedback': 'Interface feedback',
 }
 
 const OPTIONAL_PLUGINS = new Set(['SplitText', 'Flip', 'DrawSVGPlugin', 'MorphSVGPlugin', 'MotionPathPlugin'])

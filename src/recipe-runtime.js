@@ -10,8 +10,8 @@ const DEFAULT_REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)'
 /**
  * Plugins the core never imports.
  *
- * Seventeen of the sixty built-in recipes need one of these; the other
- * forty-three do not. Importing them here would put every plugin in every
+ * Twenty of the seventy built-in recipes need one of these; the other
+ * fifty do not. Importing them here would put every plugin in every
  * consumer's bundle, so they are supplied through `options.dependencies`
  * instead. `@syncedco/motion/full` wires all of them up in one import.
  */

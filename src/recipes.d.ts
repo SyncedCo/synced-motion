@@ -71,6 +71,17 @@ export declare const textHighlightSweep: MotionRuntimeRecipe
 export declare const typewriterAnnounce: MotionRuntimeRecipe
 export declare const videoPosterPlay: MotionRuntimeRecipe
 
-/** Every built-in spec. Importing this opts into all sixty recipes. */
+export declare const pathLaunch: MotionRuntimeRecipe
+export declare const discSpin: MotionRuntimeRecipe
+export declare const layeredSunrise: MotionRuntimeRecipe
+export declare const chartRedraw: MotionRuntimeRecipe
+export declare const shutterReveal: MotionRuntimeRecipe
+export declare const drawerSlide: MotionRuntimeRecipe
+export declare const amountPulse: MotionRuntimeRecipe
+export declare const successBurst: MotionRuntimeRecipe
+export declare const focusZoom: MotionRuntimeRecipe
+export declare const layoutReflow: MotionRuntimeRecipe
+
+/** Every built-in spec. Importing this opts into all seventy recipes. */
 export declare const builtinMotionSpecs: readonly MotionRuntimeRecipe[]
 export declare const SHARED_REDUCED_MOTION: Readonly<{ strategy: 'final'; behavior: string }>

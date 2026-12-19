@@ -40,6 +40,27 @@ export function createMenus({ gsap, root, reduced }) {
       panel.setAttribute('aria-hidden', String(!open))
       ownerDocument.documentElement.toggleAttribute('data-motion-scroll-locked', open)
 
+      // A zero-duration timeline is already complete when callbacks are
+      // installed. Settle reduced motion directly so focus and hiding do not
+      // depend on completion or reverse-completion events firing again.
+      if (reduced) {
+        timeline.pause()
+        if (open) {
+          panel.hidden = false
+          menu.dataset.state = 'open'
+          gsap.set(panel, { autoAlpha: 1, yPercent: 0 })
+          gsap.set(items, { autoAlpha: 1, y: 0 })
+          getFocusable(panel)[0]?.focus({ preventScroll: true })
+        } else {
+          if (restoreFocus && panel.contains(ownerDocument.activeElement)) {
+            trigger.focus({ preventScroll: true })
+          }
+          panel.hidden = true
+          menu.dataset.state = 'closed'
+        }
+        return
+      }
+
       if (open) {
         panel.hidden = false
         menu.dataset.state = 'open'

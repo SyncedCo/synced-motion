@@ -60,8 +60,8 @@ and leaves the rest of the file alone. It follows the same layout as Synced
 Flow's `synced-flow agents install`, so a project using both gets one section
 for each.
 
-The catalog contains sixty implemented and verified recipes: five recipes
-in each of twelve families. Placeholder or no-op entries are rejected from the
+The catalog contains seventy implemented and verified recipes: five recipes
+in each of fourteen families. Placeholder or no-op entries are rejected from the
 launch catalog. The CLI, MCP server, public service, gallery, and inspector all
 read the same source registry.
 

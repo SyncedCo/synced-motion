@@ -141,6 +141,13 @@ function markupForRecipe(recipe) {
     `<!-- ${recipe.id}: ${recipe.intent} -->`,
     `<!-- reduced motion: ${recipe.reducedMotion.strategy} | without JavaScript: ${recipe.noJs.behavior} -->`,
   ]
+  // Generic divs cannot represent a native dialog, SVG path or keyed layout.
+  if (['illustrated-scenes', 'interface-feedback'].includes(recipe.family)) {
+    const fixture = recipe.fixtures?.find((item) => item.id === recipe.preview?.fixture)
+    if (fixture?.markup) {
+      return [...header, '<!-- See docs/SCENES.md for setup and application events. -->', fixture.markup].join('\n')
+    }
+  }
   const open = `<section ${attribute(recipe.root.selector)}>`
   // A recipe with no child slots animates its root, so give it readable content
   // rather than emitting an empty element the author has to guess at.

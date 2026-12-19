@@ -39,6 +39,16 @@ function fixtureElement(selector, label) {
 
 function defaultFixtureMarkup(id, selector, slots) {
   const root = attributesForSelector(selector)
+  if (id === 'path-launch') return `<section ${root}><svg viewBox="0 0 260 120" aria-label="Orbital flight"><circle data-motion-core cx="130" cy="60" r="42" fill="currentColor"/><ellipse data-motion-ring cx="130" cy="60" rx="110" ry="24" stroke="orange" fill="none"/><path data-motion-spark d="M25 15h8v8h-8z" fill="orange"/><g data-motion-trail opacity="0"><path data-motion-path d="M20 60Q130 -40 240 60T20 60" fill="none" stroke="orange"/><circle data-motion-vehicle r="6" fill="orange"/></g></svg><button type="button" data-motion-play>Replay</button></section>`
+  if (id === 'disc-spin') return `<section ${root}><svg viewBox="0 0 240 140" aria-label="Record in a sleeve"><g data-motion-disc style="transform-origin:center;transform-box:fill-box"><circle cx="152" cy="70" r="56" fill="currentColor"/><circle cx="165" cy="70" r="13" fill="orange"/></g><rect data-motion-cover x="32" y="10" width="120" height="120" fill="orange"/></svg><button type="button" data-motion-play>Replay</button></section>`
+  if (id === 'layered-sunrise') return `<section ${root}><svg viewBox="0 0 720 420" aria-label="Sunrise"><defs><linearGradient id="dawn"><stop stop-color="#233753" data-motion-light="#ed7c45"/><stop offset="1" stop-color="#c86b50" data-motion-light="#ffbe65"/></linearGradient></defs><rect width="720" height="420" fill="url(#dawn)"/><circle data-motion-depth="1" cx="360" cy="210" r="90" fill="#fff5c0"/><path data-motion-depth="2" d="M0 216L420 330L720 168V420H0Z" fill="#813920"/><path data-motion-depth="3" d="M0 360L720 285V420H0Z" fill="#25202a"/></svg><button type="button" data-motion-play>Replay</button></section>`
+  if (id === 'chart-redraw') return `<section ${root}><strong data-motion-metric role="img" aria-label="12,340">12,340</strong><svg viewBox="0 0 240 90" aria-label="Visits rising"><polygon data-motion-fill points="0,80 70,36 140,50 240,8 240,80" fill="orange" opacity=".3"/><polyline data-motion-line fill="none" stroke="currentColor" stroke-width="4" points="0,80 70,36 140,50 240,8"/></svg><button type="button" data-motion-play>Replay</button></section>`
+  if (id === 'shutter-reveal') return `<section ${root}><svg viewBox="0 0 240 100" aria-label="Sunset print"><circle data-motion-image cx="120" cy="50" r="48" fill="orange"/><g fill="currentColor" aria-hidden="true"><rect data-motion-strip x="0" width="60" height="100" style="transform:scaleY(0)"/><rect data-motion-strip x="60" width="60" height="100" style="transform:scaleY(0)"/><rect data-motion-strip x="120" width="60" height="100" style="transform:scaleY(0)"/><rect data-motion-strip x="180" width="60" height="100" style="transform:scaleY(0)"/></g></svg><button type="button" data-motion-play>Replay</button></section>`
+  if (id === 'drawer-slide') return `<button type="button" data-motion-demo>Open drawer</button><dialog ${root} aria-label="Preview"><h2 data-motion-heading>Selection</h2><p data-motion-part>Two items</p><button type="button" data-motion-close>Close drawer</button></dialog>`
+  if (id === 'amount-pulse') return `<section ${root}><p>Quantity <strong data-motion-quantity>1</strong></p><strong data-motion-total>£12</strong><button type="button" data-motion-demo>Add one</button></section>`
+  if (id === 'success-burst') return `<section ${root}><span aria-hidden="true" data-motion-check>✓</span><strong data-motion-caption>Complete</strong><span aria-hidden="true"><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i><i data-motion-particle>✦</i></span><button type="button" data-motion-demo>Celebrate</button></section>`
+  if (id === 'focus-zoom') return `<div style="overflow:hidden"><svg ${root} viewBox="0 0 240 110" aria-label="Target"><circle cx="120" cy="55" r="45" fill="orange"/><circle cx="120" cy="55" r="15" fill="currentColor"/></svg></div><button type="button" data-motion-demo>Toggle zoom</button>`
+  if (id === 'layout-reflow') return `<section ${root}><div data-motion-key="a">01 · North</div><div data-motion-key="b">02 · South</div><button type="button" data-motion-demo>Reverse order</button></section>`
   if (id === 'split-lines-rise') return `<h2 ${root}>Responsive lines reveal without changing the reading order.</h2>`
   if (id === 'split-words-cascade') return `<h2 ${root}>Each readable word enters in a measured sequence.</h2>`
   if (id === 'split-chars-shimmer') return `<h2 ${root}>Character rhythm with one accessible heading.</h2>`
@@ -494,6 +504,76 @@ export const motionRecipeAuthoring = /* @__PURE__ */ Object.freeze({
     intent: 'Preserve visual continuity while a router changes page structure.',
     family: 'page-load-route',
     tags: ['route', 'shared', 'flip'],
+  },
+  'path-launch': {
+    title: 'Path launch',
+    description: 'Trace an SVG route while a vehicle follows the curve.',
+    intent: 'Launch an illustration with a moving trail and a burst of stars.',
+    family: 'illustrated-scenes',
+    tags: ['rocket', 'orbit', 'svg', 'flight'],
+  },
+  'disc-spin': {
+    title: 'Disc spin',
+    description: 'Slide a cover aside while the disc rotates and settles.',
+    intent: 'Preview a record or reveal a circular object in its sleeve.',
+    family: 'illustrated-scenes',
+    tags: ['vinyl', 'record', 'spin', 'sleeve'],
+  },
+  'layered-sunrise': {
+    title: 'Layered sunrise',
+    description: 'Lift the sun past layered hills and animate the sky colours.',
+    intent: 'Animate a landscape with a reversible change of light.',
+    family: 'illustrated-scenes',
+    tags: ['sunrise', 'sky', 'landscape', 'depth'],
+  },
+  'chart-redraw': {
+    title: 'Chart redraw',
+    description: 'Draw a trend line, lift the area fill and count up formatted totals.',
+    intent: 'Refresh a report after the selected time period changes.',
+    family: 'illustrated-scenes',
+    tags: ['chart', 'graph', 'report', 'counter'],
+  },
+  'shutter-reveal': {
+    title: 'Shutter reveal',
+    description: 'Open staggered strips around a moving image and reveal its controls.',
+    intent: 'Introduce a product or a room with an animated wipe.',
+    family: 'illustrated-scenes',
+    tags: ['blinds', 'product', 'entrance', 'shutter'],
+  },
+  'drawer-slide': {
+    title: 'Drawer slide',
+    description: 'Slide a native dialog in and out with staged content and optional image transfer.',
+    intent: 'Open a basket, quick view or navigation drawer while retaining native focus and Escape.',
+    family: 'interface-feedback',
+    tags: ['drawer', 'basket', 'dialog', 'slide'],
+  },
+  'amount-pulse': {
+    title: 'Amount pulse',
+    description: 'Emphasise a new total and the quantity that changed.',
+    intent: 'Confirm a basket update without moving keyboard focus.',
+    family: 'interface-feedback',
+    tags: ['quantity', 'subtotal', 'cart', 'basket'],
+  },
+  'success-burst': {
+    title: 'Success burst',
+    description: 'Pop a check mark and scatter decorative particles around a confirmation.',
+    intent: 'Celebrate completion while keeping the status readable.',
+    family: 'interface-feedback',
+    tags: ['confetti', 'checkout', 'check', 'success'],
+  },
+  'focus-zoom': {
+    title: 'Focus zoom',
+    description: 'Interpolate from the previous image transform to a new CSS focal point.',
+    intent: 'Inspect a product detail and return to the full view.',
+    family: 'interface-feedback',
+    tags: ['zoom', 'detail', 'focus', 'product'],
+  },
+  'layout-reflow': {
+    title: 'Layout reflow',
+    description: 'Move filtered items with FLIP or reposition ranked rows using stable keys.',
+    intent: 'Show the result of an application-owned sort or filter.',
+    family: 'interface-feedback',
+    tags: ['filter', 'table', 'sort', 'grid', 'flip'],
   },
   'route-scroll-restore': {
     title: 'Route scroll restore',

@@ -5,6 +5,8 @@ import { expect, test } from '@playwright/test'
 // measures nothing. These run in a real engine against the same fixtures the
 // gallery and the catalog use.
 const FAMILIES = [
+  { family: 'illustrated-scenes', id: 'disc-spin' },
+  { family: 'interface-feedback', id: 'amount-pulse' },
   { family: 'reveals-entrances', id: 'reveal-rise' },
   { family: 'split-text-typography', id: 'split-lines-rise' },
   { family: 'scroll-parallax', id: 'scroll-parallax' },
@@ -34,12 +36,12 @@ test.beforeEach(async ({ page }) => {
   page.motionFailures = failures
 })
 
-test('the harness registers all sixty recipes across twelve families', async ({ page }) => {
+test('the harness registers all seventy recipes across fourteen families', async ({ page }) => {
   const ids = await page.evaluate(() => window.motionHarness.ids())
   const families = await page.evaluate(() => window.motionHarness.families())
 
-  expect(ids).toHaveLength(60)
-  expect(families).toHaveLength(12)
+  expect(ids).toHaveLength(70)
+  expect(families).toHaveLength(14)
 })
 
 for (const { family, id } of FAMILIES) {
@@ -114,4 +116,37 @@ test('reduced motion leaves content at its authored final state', async ({ page 
   const measured = await page.evaluate(() => window.motionHarness.measure('[data-motion-reveal]'))
   expect(measured.opacity).toBe(1)
   expect(measured.visibility).not.toBe('hidden')
+})
+
+
+test('reduced menu focuses immediately, closes completely and restores authored state', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.evaluate(() => window.motionHarness.mount('accessible-menu', { reduced: true }))
+  const menu = page.locator('[data-motion-menu]')
+  const trigger = menu.locator('[data-motion-menu-trigger]')
+  const panel = menu.locator('[data-motion-menu-panel]')
+  const firstItem = panel.locator('a, button').first()
+  const authored = await panel.evaluate(element => ({ hidden: element.hidden, ariaHidden: element.getAttribute('aria-hidden') }))
+  for (let replay = 0; replay < 2; replay += 1) {
+    await trigger.click()
+    await expect(panel).toBeVisible()
+    await expect(firstItem).toBeFocused()
+    await expect(panel).toHaveCSS('opacity', '1')
+    await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+    await firstItem.press('Escape')
+    await expect(panel).toBeHidden()
+    await expect(menu).toHaveAttribute('data-state', 'closed')
+    await expect(trigger).toBeFocused()
+    await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    await expect(page.locator('html')).not.toHaveAttribute('data-motion-scroll-locked', '')
+  }
+  await trigger.click()
+  await expect(firstItem).toBeFocused()
+  await page.evaluate(() => window.motionHarness.destroy())
+  await expect(menu).not.toHaveAttribute('data-state', /.+/)
+  expect(await panel.evaluate(element => ({ hidden: element.hidden, ariaHidden: element.getAttribute('aria-hidden') }))).toEqual({ hidden: true, ariaHidden: null })
+  expect(authored).toEqual({ hidden: true, ariaHidden: 'true' })
+  await trigger.click()
+  expect(await panel.evaluate(element => element.hidden)).toBe(true)
+  expect(page.motionFailures).toEqual([])
 })

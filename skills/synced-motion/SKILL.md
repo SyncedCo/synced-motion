@@ -10,7 +10,7 @@ with Synced Motion (`@syncedco/motion`), or when a brief asks for scroll
 animation, reveals, pinned storytelling, marquees, split text or similar motion
 on a website.
 
-Synced Motion is a catalog of sixty validated GSAP recipes driven by
+Synced Motion is a catalog of seventy validated GSAP recipes driven by
 `data-motion-*` attributes. Every recipe declares and is tested against its
 reduced-motion behaviour, its no-JavaScript fallback, its accessibility notes
 and its cleanup. Pick a recipe before writing any animation code.
@@ -57,7 +57,7 @@ const motion = createSyncedMotion()
 </ul>
 ```
 
-- Seventeen recipes need an optional GSAP plugin (SplitText, Flip, DrawSVG,
+- Twenty recipes need an optional GSAP plugin (SplitText, Flip, DrawSVG,
   MorphSVG or MotionPath). Import from `@syncedco/motion/full`, or pass only the
   plugin needed: `createSyncedMotion({ dependencies: { SplitText } })`.
   `motion.inspect().skipped` lists any recipe skipped for a missing plugin.
@@ -127,7 +127,7 @@ arrive.
 
 Inside `node_modules/@syncedco/motion/docs/`:
 
-- `RECIPE-REFERENCE.md`: all sixty recipes, generated from the registry
+- `RECIPE-REFERENCE.md`: all seventy recipes, generated from the registry
 - `ATTRIBUTE-API.md`: the declarative attribute API
 - `API.md`: the JavaScript API
 - `INTEGRATIONS.md`: frameworks, CMSs and no-build sites

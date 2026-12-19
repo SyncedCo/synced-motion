@@ -8,8 +8,8 @@ kept honest.
 
 | Scenario | gzip | GSAP plugins pulled in |
 | --- | --- | --- |
-| `createSyncedMotion()` — all sixty recipes | 16.9 kB | ScrollTrigger |
-| `@syncedco/motion/full` — all sixty plus every plugin | 17.0 kB | ScrollTrigger, SplitText, Flip, DrawSVG, MorphSVG, MotionPath |
+| `createSyncedMotion()` — all seventy recipes | 19.9 kB | ScrollTrigger |
+| `@syncedco/motion/full` — all seventy plus every plugin | 20.0 kB | ScrollTrigger, SplitText, Flip, DrawSVG, MorphSVG, MotionPath |
 | Three individually imported recipes | 5.8 kB | ScrollTrigger |
 
 GSAP itself is a peer dependency and is excluded from these figures — you
@@ -28,7 +28,7 @@ npm run size:check
 | Import | Use it when |
 | --- | --- |
 | `@syncedco/motion` | The default. Every recipe, GSAP and ScrollTrigger only. |
-| `@syncedco/motion/full` | You want the seventeen plugin-backed recipes and don't want to think about it. |
+| `@syncedco/motion/full` | You want the twenty plugin-backed recipes and don't want to think about it. |
 | `@syncedco/motion/recipes` | You want to ship only the recipes this page uses. |
 | `@syncedco/motion/plugins` | You want the plugin set to pass through `dependencies`. |
 
@@ -59,8 +59,8 @@ becomes `revealRise`, `pinned-steps` becomes `pinnedSteps`. The full list is in
 
 ## Optional GSAP plugins
 
-Forty-three of the sixty recipes need nothing beyond GSAP and ScrollTrigger.
-The other seventeen need one of SplitText, Flip, DrawSVG, MorphSVG or
+Fifty of the seventy recipes need nothing beyond GSAP and ScrollTrigger.
+The other twenty need one of SplitText, Flip, DrawSVG, MorphSVG or
 MotionPath. Importing all five in the core would put roughly sixty kilobytes of
 GSAP into every consumer's bundle to serve a minority of recipes, so the core
 does not import them.
@@ -131,6 +131,10 @@ motion.inspect()
 
 ## Budgets
 
+The ten illustrated scene and interface feedback recipes add about 3 kB gzip
+to the two complete bundles. Their budgets increase from 17,500 to 20,500 bytes.
+The three-recipe budget remains 6,500 bytes. Selective imports can drop both new families.
+
 `scripts/check-size.mjs` links the built package into a throwaway
 `node_modules`, bundles each scenario with esbuild, and fails if a gzip budget
 regresses. It measures the published package rather than `./src` deliberately:
@@ -146,5 +150,5 @@ says why.
 Recipe specs are annotated `/* @__PURE__ */` so a bundler may drop the ones you
 never reference. Both the spec call and the nested `setupFactory(...)` call need
 the annotation — without it on the inner call, esbuild cannot prove the
-initialiser is side-effect free and retains all sixty. `npm run size:check`
+initialiser is side-effect free and retains all seventy. `npm run size:check`
 catches this.

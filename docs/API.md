@@ -92,8 +92,8 @@ It returns the same surface as `createSyncedMotion`, plus `mount()`.
 
 ```js
 createMotionRegistry(recipes?, { mode })   // build your own
-createBuiltinMotionRegistry()              // all sixty, complete manifests
-createRuntimeMotionRegistry(specs?)        // all sixty, lean specs
+createBuiltinMotionRegistry()              // all seventy, complete manifests
+createRuntimeMotionRegistry(specs?)        // all seventy, lean specs
 ```
 
 `mode` is `'complete'` (default) or `'runtime'`. Complete requires the full
