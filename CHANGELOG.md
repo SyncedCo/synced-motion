@@ -15,6 +15,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Bundle budgets** in `scripts/check-size.mjs` are part of the contract. They
   are raised deliberately, never quietly.
 
+## [0.3.0](https://github.com/SyncedCo/synced-motion/compare/v0.2.0...v0.3.0) (2026-12-19)
+
+
+### Features
+
+* add ten illustrated scenes and interface feedback recipes for Motion Studio ([#2](https://github.com/SyncedCo/synced-motion/issues/2)) ([faac7c7](https://github.com/SyncedCo/synced-motion/commit/faac7c7806a3a627cb87ea7aba2f7c9a6d48ccc8))
+
+
+### Bug Fixes
+
+* preserve menu focus and dismissal with reduced motion ([faac7c7](https://github.com/SyncedCo/synced-motion/commit/faac7c7806a3a627cb87ea7aba2f7c9a6d48ccc8))
+
 ## [0.2.0](https://github.com/SyncedCo/synced-motion/compare/v0.1.0...v0.2.0) (2026-09-25)
 
 
