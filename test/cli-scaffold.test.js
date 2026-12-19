@@ -43,6 +43,17 @@ describe('synced-motion help', () => {
 })
 
 describe('synced-motion add', () => {
+  it('preserves native dialog, SVG and keyed markup in the scene starters', async () => {
+    const { io, out } = collect()
+    await runMotionCli(['add', 'drawer-slide', 'path-launch', 'focus-zoom', 'layout-reflow', '--json'], io)
+    const starters = JSON.parse(out[0]).recipes.map((item) => item.markup)
+    expect(starters[0]).toContain('<dialog data-motion-drawer-slide')
+    expect(starters[0]).toContain('data-motion-demo')
+    expect(starters[1]).toContain('<path data-motion-path')
+    expect(starters[2]).toContain('<svg data-motion-focus-zoom')
+    expect(starters[3]).toContain('data-motion-key="b"')
+  })
+
   it('emits markup using the data-motion prefix', async () => {
     const { io, out } = collect()
     const result = await runMotionCli(['add', 'reveal-rise'], io)

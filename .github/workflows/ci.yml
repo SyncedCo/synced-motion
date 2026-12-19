@@ -37,8 +37,8 @@ jobs:
       # handshake. The same gate contributors run locally.
       - run: npm run check
 
-      - name: Verify the published tarball
-        run: npm pack --dry-run
+      - name: Pack and verify a clean consumer install
+        run: npm run pack:check
 
   browser:
     name: browser tests

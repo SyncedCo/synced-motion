@@ -20,15 +20,15 @@ const projectRoot = resolve(import.meta.dirname, '..')
 const SCENARIOS = [
   {
     id: 'core-all-recipes',
-    description: 'createSyncedMotion() with all sixty recipes',
+    description: 'createSyncedMotion() with all seventy recipes',
     source: "import { createSyncedMotion } from '@syncedco/motion'\ncreateSyncedMotion()\n",
-    budget: 17_500,
+    budget: 20_500,
   },
   {
     id: 'full-all-recipes',
     description: 'the batteries-included entry point',
     source: "import { createSyncedMotion } from '@syncedco/motion/full'\ncreateSyncedMotion()\n",
-    budget: 17_500,
+    budget: 20_500,
   },
   {
     id: 'three-recipes',

@@ -24,8 +24,8 @@ describe('built-in catalog', () => {
   it('registers every existing showcase capability once', () => {
     const service = createDefaultMotionService()
     const catalog = service.catalog()
-    expect(catalog.count).toBe(60)
-    expect(new Set(catalog.recipes.map((recipe) => recipe.id)).size).toBe(60)
+    expect(catalog.count).toBe(70)
+    expect(new Set(catalog.recipes.map((recipe) => recipe.id)).size).toBe(70)
     expect(catalog.recipes.map((recipe) => recipe.id)).toEqual(expect.arrayContaining([
       'reveal-rise',
       'split-lines-rise',
@@ -46,7 +46,7 @@ describe('built-in catalog', () => {
     expect(catalog.recipes.filter((recipe) => recipe.family === 'flip-layout')).toHaveLength(5)
     expect(catalog.recipes.filter((recipe) => recipe.family === 'svg-path-morph')).toHaveLength(5)
     expect(catalog.recipes.filter((recipe) => recipe.family === 'page-load-route')).toHaveLength(5)
-    expect(new Set(catalog.recipes.map((recipe) => recipe.family))).toHaveLength(12)
+    expect(new Set(catalog.recipes.map((recipe) => recipe.family))).toHaveLength(14)
   })
 })
 
@@ -176,7 +176,7 @@ describe('MCP protocol server', () => {
 
     const result = await client.callTool({ name: 'motion_catalog', arguments: {} })
     expect(result.isError).not.toBe(true)
-    expect(result.structuredContent).toEqual(expect.objectContaining({ count: 60 }))
+    expect(result.structuredContent).toEqual(expect.objectContaining({ count: 70 }))
 
     const suggestions = await client.callTool({
       name: 'motion_suggest',

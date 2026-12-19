@@ -69,7 +69,7 @@ It is not intended to recreate Webflow's hosted visual Designer, billing platfor
 - FLIP-powered layout transitions;
 - route transition adapters;
 - framework adapters for React, Vue, Svelte, Astro, and WordPress;
-- a sixty-recipe catalog, project scaffolding CLI, and local stdio MCP server;
+- a seventy-recipe catalog, project scaffolding CLI, and local stdio MCP server;
 - a local gallery, inspector diagnostics, and performance metadata;
 - CMS and localization integration examples.
 

@@ -55,7 +55,7 @@ function behaviorDependencies() {
 }
 
 describe('production recipe catalog', () => {
-  it('contains exactly five implemented recipes in each of twelve families', () => {
+  it('contains exactly five implemented recipes in each of fourteen families', () => {
     const registry = createBuiltinMotionRegistry()
     const recipes = registry.list()
     const families = recipes.reduce((groups, recipe) => {
@@ -65,8 +65,8 @@ describe('production recipe catalog', () => {
       return groups
     }, new Map())
 
-    expect(recipes).toHaveLength(60)
-    expect(families.size).toBe(12)
+    expect(recipes).toHaveLength(70)
+    expect(families.size).toBe(14)
     for (const [family, entries] of families) expect(entries, family).toHaveLength(5)
     expect(recipes.every((recipe) => typeof recipe.setup === 'function')).toBe(true)
   })

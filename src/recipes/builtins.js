@@ -2,7 +2,7 @@ import { describeBuiltinSpecs } from './authoring.js'
 import { createMotionRegistry } from './registry.js'
 
 /**
- * Complete, documentation-grade manifests for the sixty built-in recipes.
+ * Complete, documentation-grade manifests for the seventy built-in recipes.
  *
  * These carry prose, preview and fixture metadata and are what the CLI, MCP
  * server, gallery and inspector consume. Browser bundles should import

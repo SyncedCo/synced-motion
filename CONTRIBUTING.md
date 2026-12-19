@@ -96,5 +96,7 @@ Every push to `main` updates a release pull request with the next version and
 changelog. Merging it tags `vX.Y.Z`, creates the GitHub release, runs the full
 gate including browser tests, and publishes to npm through trusted publishing.
 
+Use `npm run check` followed by `npm run pack:check` to inspect the package and install it into a clean consumer directory. The package check compares the installed exports, CLI catalogue, documentation and runtime specs with the source. It does not publish anything. To keep a checked archive, run `npm run pack:check -- --out /path/to/empty-directory`.
+
 See [CHANGELOG.md](CHANGELOG.md) for the versioning policy — recipe IDs and the
 attribute prefix are public API, and bundle budgets are part of the contract.

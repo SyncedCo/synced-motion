@@ -1,6 +1,8 @@
 import '../../src/synced-flow.css'
 import '../../src/styles.css'
 import './preview.css'
+import { connectFeedbackExample } from '../../docs/examples/feedback.js'
+import '../../docs/examples/feedback.css'
 import { createBuiltinMotionRegistry, createMotionRuntime } from '../../src/index.js'
 import { motionPlugins } from '../../src/plugins.js'
 import { renderPreviewError } from './preview-dom.js'
@@ -24,6 +26,7 @@ try {
   if (!fixture) throw new Error(`Unknown fixture "${fixtureId ?? ''}".`)
   const parameters = JSON.parse(query.get('parameters') ?? '{}')
   stage.innerHTML = fixture.markup
+  connectFeedbackExample(stage)
   document.title = `Preview: ${recipe.title}`
   title.textContent = `${recipe.title} preview`
   runtime = createMotionRuntime({

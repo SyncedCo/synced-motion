@@ -53,7 +53,7 @@ fixtures. `runtime` validates only what the browser reads.
 Because each spec is a separate named export annotated `/* @__PURE__ */`, a page
 that imports three recipes bundles three recipes. When adding a recipe, annotate
 both the `spec(...)` call and the nested `setupFactory(...)` call, or bundlers
-will retain all sixty; `npm run size:check` will fail if you forget.
+will retain all seventy; `npm run size:check` will fail if you forget.
 
 After changing any recipe, regenerate the reference:
 
@@ -69,10 +69,11 @@ catalog, recipe lookup, deterministic suggestion, validation, and motion-plan
 data without performing file or process side effects. The CLI and MCP server
 must use this service rather than reimplementing catalog logic.
 
-The built-in registry contains sixty stable recipe IDs across twelve families:
+The built-in registry contains seventy stable recipe IDs across fourteen families:
 reveals/entrances, split-text/typography, scroll/parallax, pinned storytelling,
 horizontal galleries, hover/focus/pointer, navigation/overlay, media/mask/clip,
-loops/progress/ambient, FLIP/layout, SVG/path/morph, and page-load/route.
+loops/progress/ambient, FLIP/layout, SVG/path/morph, page-load/route,
+illustrated scenes and interface feedback. See [scene and interaction events](SCENES.md).
 Every family contains five implemented recipes.
 
 ## Preview fixtures

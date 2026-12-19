@@ -38,11 +38,11 @@ function stubDependencies() {
 }
 
 describe('runtime payload', () => {
-  it('registers the same sixty recipe ids as the documentation catalog', () => {
+  it('registers the same seventy recipe ids as the documentation catalog', () => {
     const runtimeIds = createRuntimeMotionRegistry().list().map((recipe) => recipe.id).sort()
     const catalogIds = createBuiltinMotionRegistry().list().map((recipe) => recipe.id).sort()
 
-    expect(runtimeIds).toHaveLength(60)
+    expect(runtimeIds).toHaveLength(70)
     expect(runtimeIds).toEqual(catalogIds)
   })
 

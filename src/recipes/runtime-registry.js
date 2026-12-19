@@ -4,7 +4,7 @@ import { builtinMotionSpecs } from './specs.js'
 /**
  * The registry the browser runtime mounts.
  *
- * It registers the same sixty recipe IDs as `createBuiltinMotionRegistry()`
+ * It registers the same seventy recipe IDs as `createBuiltinMotionRegistry()`
  * but from lean specs: no titles, descriptions, intents, tags, accessibility
  * prose or fixture markup. Those exist for humans and agents reading the
  * catalog, and are dead weight in a page bundle.

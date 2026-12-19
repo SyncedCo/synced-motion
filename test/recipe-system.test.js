@@ -145,7 +145,7 @@ describe('root-scoped motion runtime', () => {
     dependencies.gsap.from = vi.fn(() => ({ kill: vi.fn(), revert: vi.fn(), scrollTrigger: { kill: vi.fn() } }))
     const motion = createSyncedMotion({ dependencies })
 
-    expect(motion.registry.list()).toHaveLength(60)
+    expect(motion.registry.list()).toHaveLength(70)
     expect(motion.inspect().mounted).toEqual(expect.arrayContaining([
       expect.objectContaining({ id: 'reveal-rise' }),
     ]))

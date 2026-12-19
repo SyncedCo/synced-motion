@@ -120,7 +120,7 @@ The core covers every recipe that needs only ScrollTrigger:
 ```
 <!-- x-release-please-end -->
 
-For all sixty recipes, including split text, FLIP and SVG, use the `full`
+For all seventy recipes, including split text, FLIP and SVG, use the `full`
 entry and map the optional GSAP plugins as well:
 
 <!-- x-release-please-start-version -->

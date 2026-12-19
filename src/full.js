@@ -5,9 +5,9 @@ import { motionPlugins } from './plugins.js'
 /**
  * Batteries-included entry point.
  *
- * `@syncedco/motion` ships gsap and ScrollTrigger only, so the forty-three
+ * `@syncedco/motion` ships gsap and ScrollTrigger only, so the fifty
  * recipes that need nothing else stay cheap. Swap the import specifier to
- * `@syncedco/motion/full` to enable all sixty, at the cost of bundling
+ * `@syncedco/motion/full` to enable all seventy, at the cost of bundling
  * SplitText, Flip, DrawSVG, MorphSVG and MotionPath.
  */
 export function createSyncedMotion(options = {}) {

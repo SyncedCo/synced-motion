@@ -2,7 +2,7 @@
 
 Accessible scroll and interaction animation for the web, in two attributes.
 
-Sixty production recipes built on GSAP, where reduced motion, keyboard
+Seventy production recipes built on GSAP, where reduced motion, keyboard
 behaviour, no-JavaScript fallbacks and deterministic cleanup are part of the
 contract instead of something you remember to add later.
 
@@ -11,7 +11,7 @@ names. Works in plain HTML, React, Vue, Svelte, Astro and WordPress, with any
 CSS, and [pairs naturally with Synced Flow](#pairs-well-with-synced-flow).
 
 **[See it live](https://syncedco.github.io/synced-motion/)** ·
-[Browse all sixty recipes](https://syncedco.github.io/synced-motion/gallery/) ·
+[Browse all seventy recipes](https://syncedco.github.io/synced-motion/gallery/) ·
 [Full-page examples](https://syncedco.github.io/synced-motion/examples/)
 
 ```bash
@@ -93,12 +93,26 @@ The validator enforces this: it will not let a recipe target `body`, animate
 layout properties without explicitly opting in, or ship without a declared
 fallback.
 
+## Interactive scenes
+
+[Use the scenes and feedback recipes](docs/SCENES.md) for illustrations, reports, drawers and shopping interactions. In Motion Studio, select **After**, tune the playback speed and copy the HTML, CSS and JavaScript into a Vite project. The ten new examples need only this package and GSAP.
+
+| Illustration or report | User interaction |
+| --- | --- |
+| `pathLaunch` follows an SVG path | `drawerSlide` opens and closes a native dialog |
+| `discSpin` slides a record out of its sleeve | `amountPulse` highlights quantity changes |
+| `layeredSunrise` animates an SVG landscape | `successBurst` celebrates a completed action |
+| `chartRedraw` traces a graph and counts up totals | `focusZoom` moves to a new image detail |
+| `shutterReveal` uncovers artwork in strips | `layoutReflow` moves filtered or sorted items |
+
+For a small bundle, import individual recipes from `@syncedco/motion/recipes`. Pass the plugins listed in the [reference](docs/RECIPE-REFERENCE.md) through `dependencies`. The `@syncedco/motion/full` entry point includes all optional plugins.
+
 ## Pay for what you use
 
 The core imports GSAP and ScrollTrigger. Nothing else.
 
 ```js
-// All sixty recipes, ScrollTrigger only.        16.9 kB gzip
+// All seventy recipes, ScrollTrigger only.        19.9 kB gzip
 import { createSyncedMotion } from '@syncedco/motion'
 
 // Only what this page uses.                      5.8 kB gzip
@@ -110,7 +124,7 @@ createMotionRuntime({
 })
 ```
 
-Seventeen recipes need an optional GSAP plugin (SplitText, Flip, DrawSVG,
+Twenty recipes need an optional GSAP plugin (SplitText, Flip, DrawSVG,
 MorphSVG or MotionPath). Rather than putting all five in your bundle, the core
 skips those recipes and tells you exactly what is missing:
 
@@ -138,7 +152,7 @@ package as a consumer installs it.
 ## Browse the recipes
 
 **[Open the recipe gallery](https://syncedco.github.io/synced-motion/gallery/)**
-to search all sixty, inspect their slots and fallbacks, tune bounded
+to search all seventy, inspect their slots and fallbacks, tune bounded
 parameters, simulate reduced motion, and copy the markup. Or read
 [the generated reference](docs/RECIPE-REFERENCE.md), which is produced from the
 registry so it cannot drift from the code.
@@ -284,7 +298,7 @@ See [the recipe system](docs/RECIPES.md).
 
 [Full index](docs/README.md).
 
-- [Recipe reference](docs/RECIPE-REFERENCE.md) — all sixty, generated
+- [Recipe reference](docs/RECIPE-REFERENCE.md) — all seventy, generated
 - [Declarative attribute API](docs/ATTRIBUTE-API.md)
 - [JavaScript API](docs/API.md)
 - [Bundle size and performance](docs/PERFORMANCE.md)

@@ -1,3 +1,17 @@
+import {
+  pathLaunch as mountPathLaunch,
+  discSpin as mountDiscSpin,
+  layeredSunrise as mountLayeredSunrise,
+  chartRedraw as mountChartRedraw,
+  shutterReveal as mountShutterReveal,
+} from '../patterns/scenes.js'
+import {
+  drawerSlide as mountDrawerSlide,
+  amountPulse as mountAmountPulse,
+  successBurst as mountSuccessBurst,
+  focusZoom as mountFocusZoom,
+  layoutReflow as mountLayoutReflow,
+} from '../patterns/interactions.js'
 import { createExpandPanels } from '../patterns/expand-panels.js'
 import { createFounderScenes } from '../patterns/founder-scene.js'
 import { createHoverMedia } from '../patterns/hover-media.js'
@@ -81,6 +95,7 @@ export const SHARED_REDUCED_MOTION = /* @__PURE__ */ Object.freeze({
  */
 function spec({
   id,
+  version = '1.0.0',
   selector,
   slots = [],
   parameters = {},
@@ -92,7 +107,7 @@ function spec({
   return Object.freeze({
   schemaVersion: '1',
   id,
-  version: '1.0.0',
+  version,
   root: { selector },
   slots: [{ name: 'root' }, ...slots],
   parameters,
@@ -325,7 +340,7 @@ export const pointerSpotlight = /* @__PURE__ */ spec({
 })
 
 export const accessibleMenu = /* @__PURE__ */ spec({
-  id: 'accessible-menu',
+  id: 'accessible-menu', version: '1.0.1',
        selector: '[data-motion-menu]',
   slots: [{ name: 'trigger', selector: '[data-motion-menu-trigger]' }, { name: 'panel', selector: '[data-motion-menu-panel]' }, { name: 'items', selector: '[data-motion-menu-item]', multiple: true }],
   triggers: [{ type: 'click' }, { type: 'focus' }], dependencies: ['gsap'], setup: /* @__PURE__ */ setupFactory(createMenus),
@@ -475,7 +490,126 @@ export const routeScrollRestore = /* @__PURE__ */ spec({
   triggers: [{ type: 'route' }], dependencies: ['ScrollTrigger'], setup: /* @__PURE__ */ setupFactory(createRouteScrollRestores),
 })
 
-/** Every built-in spec. Importing this array opts into all sixty recipes. */
+export const pathLaunch = /* @__PURE__ */ spec({
+  id: 'path-launch', selector: '[data-motion-path-launch]',
+  slots: [
+    { name: 'core', selector: '[data-motion-core]' },
+    { name: 'ring', selector: '[data-motion-ring]' },
+    { name: 'sparks', selector: '[data-motion-spark]', multiple: true },
+    { name: 'trail', selector: '[data-motion-trail]' },
+    { name: 'path', selector: '[data-motion-path]' },
+    { name: 'vehicle', selector: '[data-motion-vehicle]' },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'load' }, { type: 'click' }, { type: 'state' }],
+  dependencies: ['gsap', 'MotionPathPlugin', 'DrawSVGPlugin'], setup: mountPathLaunch,
+})
+
+export const discSpin = /* @__PURE__ */ spec({
+  id: 'disc-spin', selector: '[data-motion-disc-spin]',
+  slots: [
+    { name: 'cover', selector: '[data-motion-cover]' },
+    { name: 'disc', selector: '[data-motion-disc]' },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'load' }, { type: 'click' }, { type: 'state' }],
+  dependencies: ['gsap'], setup: mountDiscSpin,
+})
+
+export const layeredSunrise = /* @__PURE__ */ spec({
+  id: 'layered-sunrise', selector: '[data-motion-layered-sunrise]',
+  slots: [
+    { name: 'sun', selector: '[data-motion-depth="1"]' },
+    { name: 'ridge', selector: '[data-motion-depth="2"]' },
+    { name: 'foreground', selector: '[data-motion-depth="3"]' },
+    { name: 'stops', selector: '[data-motion-light]', multiple: true },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'load' }, { type: 'click' }, { type: 'state' }],
+  dependencies: ['gsap'], setup: mountLayeredSunrise,
+})
+
+export const chartRedraw = /* @__PURE__ */ spec({
+  id: 'chart-redraw', selector: '[data-motion-chart-redraw]',
+  slots: [
+    { name: 'line', selector: '[data-motion-line]' },
+    { name: 'fill', selector: '[data-motion-fill]' },
+    { name: 'metrics', selector: '[data-motion-metric]', multiple: true },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'load' }, { type: 'click' }, { type: 'state' }],
+  dependencies: ['gsap', 'DrawSVGPlugin'], setup: mountChartRedraw,
+})
+
+export const shutterReveal = /* @__PURE__ */ spec({
+  id: 'shutter-reveal', selector: '[data-motion-shutter-reveal]',
+  slots: [
+    { name: 'strips', selector: '[data-motion-strip]', multiple: true },
+    { name: 'image', selector: '[data-motion-image]' },
+    { name: 'mark', selector: '[data-motion-mark]', required: false },
+    { name: 'details', selector: '[data-motion-detail]', multiple: true, required: false },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'load' }, { type: 'click' }, { type: 'state' }],
+  dependencies: ['gsap'], setup: mountShutterReveal,
+})
+
+export const drawerSlide = /* @__PURE__ */ spec({
+  id: 'drawer-slide', selector: '[data-motion-drawer-slide]',
+  slots: [
+    { name: 'close', selector: '[data-motion-close]', required: false },
+    { name: 'heading', selector: '[data-motion-heading]', required: false },
+    { name: 'parts', selector: '[data-motion-part]', multiple: true, required: false },
+    { name: 'media', selector: '[data-motion-photo]', multiple: true, required: false },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'state' }],
+  dependencies: ['gsap'], setup: mountDrawerSlide,
+})
+
+export const amountPulse = /* @__PURE__ */ spec({
+  id: 'amount-pulse', selector: '[data-motion-amount-pulse]',
+  slots: [
+    { name: 'total', selector: '[data-motion-total]' },
+    { name: 'quantities', selector: '[data-motion-quantity]', multiple: true, required: false },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'state' }],
+  dependencies: ['gsap'], setup: mountAmountPulse,
+})
+
+export const successBurst = /* @__PURE__ */ spec({
+  id: 'success-burst', selector: '[data-motion-success-burst]',
+  slots: [
+    { name: 'mark', selector: '[data-motion-check]' },
+    { name: 'caption', selector: '[data-motion-caption]' },
+    { name: 'particles', selector: '[data-motion-particle]', multiple: true },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'state' }],
+  dependencies: ['gsap'], setup: mountSuccessBurst,
+})
+
+export const focusZoom = /* @__PURE__ */ spec({
+  id: 'focus-zoom', selector: '[data-motion-focus-zoom]',
+  slots: [
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'state' }],
+  dependencies: ['gsap'], setup: mountFocusZoom,
+})
+
+export const layoutReflow = /* @__PURE__ */ spec({
+  id: 'layout-reflow', selector: '[data-motion-layout-reflow]',
+  slots: [
+    { name: 'items', selector: '[data-motion-key]', multiple: true },
+  ],
+  parameters: { speed: { type: 'number', default: 1, min: 0.25, max: 3 } },
+  triggers: [{ type: 'state' }],
+  dependencies: ['gsap', 'Flip'], setup: mountLayoutReflow,
+})
+
+/** Every built-in spec. Importing this array opts into all seventy recipes. */
 export const builtinMotionSpecs = /* @__PURE__ */ Object.freeze([
   revealRise,
   revealStaggerCascade,
@@ -537,4 +671,14 @@ export const builtinMotionSpecs = /* @__PURE__ */ Object.freeze([
   routeFade,
   routeSharedMedia,
   routeScrollRestore,
+  pathLaunch,
+  discSpin,
+  layeredSunrise,
+  chartRedraw,
+  shutterReveal,
+  drawerSlide,
+  amountPulse,
+  successBurst,
+  focusZoom,
+  layoutReflow,
 ])

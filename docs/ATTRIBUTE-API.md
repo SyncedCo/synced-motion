@@ -1,7 +1,7 @@
 # Declarative attribute API
 
 Hand-written guide to the most commonly used recipes, with the reasoning behind
-each contract. For the complete generated list of all sixty, see
+each contract. For the complete generated list of all seventy, see
 [the recipe reference](RECIPE-REFERENCE.md).
 
 Every attribute uses the `data-motion-` prefix.
