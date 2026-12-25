@@ -320,6 +320,8 @@
   }
 
 @layer utilities {
-
+  [class~="block"]{display:block}
+  [class~="fixed"]{position:fixed}
+  [class~="static"]{position:static}
 
 }

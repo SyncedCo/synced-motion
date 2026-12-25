@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-prototype-palette="paper">
+  <head><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2440'/%3E%3Cpath d='M8 22V10l8 12 8-12v12' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A visual atlas of all seventy Synced Motion recipes." />
+    <title>Synced Motion visual atlas prototype</title>
+  </head>
+  <body>
+    <a class="sf-skip-link" href="#prototype-main">Skip to motion atlas</a>
+    <header class="prototype-header">
+      <a class="prototype-wordmark sf-link-plain" href="../">Synced Motion</a>
+      <span class="prototype-label">Visual atlas · local prototype</span>
+      <a class="sf-link" href="../gallery/">Current gallery</a>
+    </header>
+    <main id="prototype-main" class="prototype-main sf-container sf-container--wide">
+      <section id="atlas-view" aria-labelledby="atlas-title">
+        <div class="prototype-lead">
+          <div>
+            <h1 id="atlas-title" class="prototype-title">Motion, at a glance.</h1>
+            <p class="prototype-deck">Find a motion. Open its live preview, then copy the setup.</p>
+          </div>
+          <label class="sf-field prototype-palette-field">
+            <span class="sf-label">Palette proposal</span>
+            <select id="palette-select" class="sf-select" aria-describedby="palette-note">
+              <option value="paper">Paper Lab</option>
+              <option value="signal">Signal Studio</option>
+              <option value="night">Night Spectrum</option>
+            </select>
+            <small id="palette-note">Try the three colour directions.</small>
+          </label>
+        </div>
+        <div class="prototype-tools">
+          <label class="sf-field prototype-search">
+            <span class="sf-label">Find a motion</span>
+            <input id="recipe-search" class="sf-input" type="search" placeholder="Search reveal, pointer, route…" />
+          </label>
+          <div>
+            <span class="sf-label">Families</span>
+            <div id="family-chips" class="prototype-chips" role="group" aria-label="Filter by recipe family"></div>
+          </div>
+        </div>
+        <p id="recipe-count" class="prototype-count" role="status" aria-live="polite"></p>
+        <div id="recipe-grid" class="prototype-grid" aria-label="Motion recipe illustrations"></div>
+        <div id="recipe-empty" class="sf-empty-state" hidden><h2 class="sf-text-h3">No matching motion</h2><p>Try a broader word or choose All.</p></div>
+      </section>
+      <section id="detail-view" class="prototype-detail" aria-labelledby="detail-title" hidden></section>
+    </main>
+    <noscript><div class="sf-alert">This prototype needs JavaScript to search the registry and mount live previews. The production recipe reference remains available in <code>docs/RECIPE-REFERENCE.md</code>.</div></noscript>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

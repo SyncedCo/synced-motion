@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-13T10:42:48.416Z",
+  "title": "Design System: Synced Motion",
+  "extensions": {
+    "colorMeta": {
+      "default-background": {
+        "role": "neutral",
+        "displayName": "Incumbent · Background",
+        "tonalRamp": [
+          "oklch(15% 0.025 255)",
+          "oklch(26% 0.025 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(49% 0.025 255)",
+          "oklch(61% 0.025 255)",
+          "oklch(72% 0.025 255)",
+          "oklch(84% 0.025 255)",
+          "oklch(95% 0.025 255)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-foreground": {
+        "role": "neutral",
+        "displayName": "Incumbent · Reading ink",
+        "tonalRamp": [
+          "oklch(15% 0.012 82)",
+          "oklch(26% 0.012 82)",
+          "oklch(38% 0.012 82)",
+          "oklch(49% 0.012 82)",
+          "oklch(61% 0.012 82)",
+          "oklch(72% 0.012 82)",
+          "oklch(84% 0.012 82)",
+          "oklch(95% 0.012 82)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-muted": {
+        "role": "neutral",
+        "displayName": "Incumbent · Secondary text",
+        "tonalRamp": [
+          "oklch(15% 0.018 240)",
+          "oklch(26% 0.018 240)",
+          "oklch(38% 0.018 240)",
+          "oklch(49% 0.018 240)",
+          "oklch(61% 0.018 240)",
+          "oklch(72% 0.018 240)",
+          "oklch(84% 0.018 240)",
+          "oklch(95% 0.018 240)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-surface": {
+        "role": "neutral",
+        "displayName": "Incumbent · Surface",
+        "tonalRamp": [
+          "oklch(15% 0.027 252)",
+          "oklch(26% 0.027 252)",
+          "oklch(38% 0.027 252)",
+          "oklch(49% 0.027 252)",
+          "oklch(61% 0.027 252)",
+          "oklch(72% 0.027 252)",
+          "oklch(84% 0.027 252)",
+          "oklch(95% 0.027 252)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-surface-inset": {
+        "role": "neutral",
+        "displayName": "Incumbent · Recessed stage",
+        "tonalRamp": [
+          "oklch(15% 0.026 256)",
+          "oklch(26% 0.026 256)",
+          "oklch(38% 0.026 256)",
+          "oklch(49% 0.026 256)",
+          "oklch(61% 0.026 256)",
+          "oklch(72% 0.026 256)",
+          "oklch(84% 0.026 256)",
+          "oklch(95% 0.026 256)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-border": {
+        "role": "neutral",
+        "displayName": "Incumbent · Separator",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-primary": {
+        "role": "primary",
+        "displayName": "Incumbent · Action accent",
+        "tonalRamp": [
+          "oklch(15% 0.1 181)",
+          "oklch(26% 0.1 181)",
+          "oklch(38% 0.1 181)",
+          "oklch(49% 0.1 181)",
+          "oklch(61% 0.1 181)",
+          "oklch(72% 0.1 181)",
+          "oklch(84% 0.1 181)",
+          "oklch(95% 0.1 181)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-primary-foreground": {
+        "role": "neutral",
+        "displayName": "Incumbent · Action ink",
+        "tonalRamp": [
+          "oklch(15% 0.025 255)",
+          "oklch(26% 0.025 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(49% 0.025 255)",
+          "oklch(61% 0.025 255)",
+          "oklch(72% 0.025 255)",
+          "oklch(84% 0.025 255)",
+          "oklch(95% 0.025 255)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "default-accent": {
+        "role": "secondary",
+        "displayName": "Incumbent · Illustration accent",
+        "tonalRamp": [
+          "oklch(15% 0.11 75)",
+          "oklch(26% 0.11 75)",
+          "oklch(38% 0.11 75)",
+          "oklch(49% 0.11 75)",
+          "oklch(61% 0.11 75)",
+          "oklch(72% 0.11 75)",
+          "oklch(84% 0.11 75)",
+          "oklch(95% 0.11 75)"
+        ],
+        "status": "current-incumbent",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-background": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Background",
+        "tonalRamp": [
+          "oklch(15% 0.018 82)",
+          "oklch(26% 0.018 82)",
+          "oklch(38% 0.018 82)",
+          "oklch(49% 0.018 82)",
+          "oklch(61% 0.018 82)",
+          "oklch(72% 0.018 82)",
+          "oklch(84% 0.018 82)",
+          "oklch(95% 0.018 82)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-foreground": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Reading ink",
+        "tonalRamp": [
+          "oklch(15% 0.025 258)",
+          "oklch(26% 0.025 258)",
+          "oklch(38% 0.025 258)",
+          "oklch(49% 0.025 258)",
+          "oklch(61% 0.025 258)",
+          "oklch(72% 0.025 258)",
+          "oklch(84% 0.025 258)",
+          "oklch(95% 0.025 258)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-muted": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Secondary text",
+        "tonalRamp": [
+          "oklch(15% 0.025 258)",
+          "oklch(26% 0.025 258)",
+          "oklch(38% 0.025 258)",
+          "oklch(49% 0.025 258)",
+          "oklch(61% 0.025 258)",
+          "oklch(72% 0.025 258)",
+          "oklch(84% 0.025 258)",
+          "oklch(95% 0.025 258)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-surface": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Surface",
+        "tonalRamp": [
+          "oklch(15% 0.008 82)",
+          "oklch(26% 0.008 82)",
+          "oklch(38% 0.008 82)",
+          "oklch(49% 0.008 82)",
+          "oklch(61% 0.008 82)",
+          "oklch(72% 0.008 82)",
+          "oklch(84% 0.008 82)",
+          "oklch(95% 0.008 82)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-surface-inset": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Recessed stage",
+        "tonalRamp": [
+          "oklch(15% 0.025 258)",
+          "oklch(26% 0.025 258)",
+          "oklch(38% 0.025 258)",
+          "oklch(49% 0.025 258)",
+          "oklch(61% 0.025 258)",
+          "oklch(72% 0.025 258)",
+          "oklch(84% 0.025 258)",
+          "oklch(95% 0.025 258)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-primary": {
+        "role": "primary",
+        "displayName": "Paper Lab · Action accent",
+        "tonalRamp": [
+          "oklch(15% 0.19 258)",
+          "oklch(26% 0.19 258)",
+          "oklch(38% 0.19 258)",
+          "oklch(49% 0.19 258)",
+          "oklch(61% 0.19 258)",
+          "oklch(72% 0.19 258)",
+          "oklch(84% 0.19 258)",
+          "oklch(95% 0.19 258)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-primary-foreground": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Action ink",
+        "tonalRamp": [
+          "oklch(15% 0.008 82)",
+          "oklch(26% 0.008 82)",
+          "oklch(38% 0.008 82)",
+          "oklch(49% 0.008 82)",
+          "oklch(61% 0.008 82)",
+          "oklch(72% 0.008 82)",
+          "oklch(84% 0.008 82)",
+          "oklch(95% 0.008 82)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-accent": {
+        "role": "secondary",
+        "displayName": "Paper Lab · Illustration accent",
+        "tonalRamp": [
+          "oklch(15% 0.2 34)",
+          "oklch(26% 0.2 34)",
+          "oklch(38% 0.2 34)",
+          "oklch(49% 0.2 34)",
+          "oklch(61% 0.2 34)",
+          "oklch(72% 0.2 34)",
+          "oklch(84% 0.2 34)",
+          "oklch(95% 0.2 34)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-paper-prototype-poster-ink": {
+        "role": "neutral",
+        "displayName": "Paper Lab · Poster ink",
+        "tonalRamp": [
+          "oklch(15% 0.018 82)",
+          "oklch(26% 0.018 82)",
+          "oklch(38% 0.018 82)",
+          "oklch(49% 0.018 82)",
+          "oklch(61% 0.018 82)",
+          "oklch(72% 0.018 82)",
+          "oklch(84% 0.018 82)",
+          "oklch(95% 0.018 82)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-background": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Background",
+        "tonalRamp": [
+          "oklch(15% 0.025 255)",
+          "oklch(26% 0.025 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(49% 0.025 255)",
+          "oklch(61% 0.025 255)",
+          "oklch(72% 0.025 255)",
+          "oklch(84% 0.025 255)",
+          "oklch(95% 0.025 255)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-foreground": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Reading ink",
+        "tonalRamp": [
+          "oklch(15% 0.018 82)",
+          "oklch(26% 0.018 82)",
+          "oklch(38% 0.018 82)",
+          "oklch(49% 0.018 82)",
+          "oklch(61% 0.018 82)",
+          "oklch(72% 0.018 82)",
+          "oklch(84% 0.018 82)",
+          "oklch(95% 0.018 82)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-muted": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Secondary text",
+        "tonalRamp": [
+          "oklch(15% 0.02 245)",
+          "oklch(26% 0.02 245)",
+          "oklch(38% 0.02 245)",
+          "oklch(49% 0.02 245)",
+          "oklch(61% 0.02 245)",
+          "oklch(72% 0.02 245)",
+          "oklch(84% 0.02 245)",
+          "oklch(95% 0.02 245)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-surface": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Surface",
+        "tonalRamp": [
+          "oklch(15% 0.03 255)",
+          "oklch(26% 0.03 255)",
+          "oklch(38% 0.03 255)",
+          "oklch(49% 0.03 255)",
+          "oklch(61% 0.03 255)",
+          "oklch(72% 0.03 255)",
+          "oklch(84% 0.03 255)",
+          "oklch(95% 0.03 255)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-surface-inset": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Recessed stage",
+        "tonalRamp": [
+          "oklch(15% 0.02 258)",
+          "oklch(26% 0.02 258)",
+          "oklch(38% 0.02 258)",
+          "oklch(49% 0.02 258)",
+          "oklch(61% 0.02 258)",
+          "oklch(72% 0.02 258)",
+          "oklch(84% 0.02 258)",
+          "oklch(95% 0.02 258)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-primary": {
+        "role": "primary",
+        "displayName": "Signal Studio · Action accent",
+        "tonalRamp": [
+          "oklch(15% 0.2 34)",
+          "oklch(26% 0.2 34)",
+          "oklch(38% 0.2 34)",
+          "oklch(49% 0.2 34)",
+          "oklch(61% 0.2 34)",
+          "oklch(72% 0.2 34)",
+          "oklch(84% 0.2 34)",
+          "oklch(95% 0.2 34)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-primary-foreground": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Action ink",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(26% 0.02 255)",
+          "oklch(38% 0.02 255)",
+          "oklch(49% 0.02 255)",
+          "oklch(61% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-accent": {
+        "role": "secondary",
+        "displayName": "Signal Studio · Illustration accent",
+        "tonalRamp": [
+          "oklch(15% 0.12 220)",
+          "oklch(26% 0.12 220)",
+          "oklch(38% 0.12 220)",
+          "oklch(49% 0.12 220)",
+          "oklch(61% 0.12 220)",
+          "oklch(72% 0.12 220)",
+          "oklch(84% 0.12 220)",
+          "oklch(95% 0.12 220)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-signal-prototype-poster-ink": {
+        "role": "neutral",
+        "displayName": "Signal Studio · Poster ink",
+        "tonalRamp": [
+          "oklch(15% 0.018 82)",
+          "oklch(26% 0.018 82)",
+          "oklch(38% 0.018 82)",
+          "oklch(49% 0.018 82)",
+          "oklch(61% 0.018 82)",
+          "oklch(72% 0.018 82)",
+          "oklch(84% 0.018 82)",
+          "oklch(95% 0.018 82)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-background": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Background",
+        "tonalRamp": [
+          "oklch(15% 0.035 315)",
+          "oklch(26% 0.035 315)",
+          "oklch(38% 0.035 315)",
+          "oklch(49% 0.035 315)",
+          "oklch(61% 0.035 315)",
+          "oklch(72% 0.035 315)",
+          "oklch(84% 0.035 315)",
+          "oklch(95% 0.035 315)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-foreground": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Reading ink",
+        "tonalRamp": [
+          "oklch(15% 0.035 305)",
+          "oklch(26% 0.035 305)",
+          "oklch(38% 0.035 305)",
+          "oklch(49% 0.035 305)",
+          "oklch(61% 0.035 305)",
+          "oklch(72% 0.035 305)",
+          "oklch(84% 0.035 305)",
+          "oklch(95% 0.035 305)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-muted": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Secondary text",
+        "tonalRamp": [
+          "oklch(15% 0.035 305)",
+          "oklch(26% 0.035 305)",
+          "oklch(38% 0.035 305)",
+          "oklch(49% 0.035 305)",
+          "oklch(61% 0.035 305)",
+          "oklch(72% 0.035 305)",
+          "oklch(84% 0.035 305)",
+          "oklch(95% 0.035 305)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-surface": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Surface",
+        "tonalRamp": [
+          "oklch(15% 0.045 315)",
+          "oklch(26% 0.045 315)",
+          "oklch(38% 0.045 315)",
+          "oklch(49% 0.045 315)",
+          "oklch(61% 0.045 315)",
+          "oklch(72% 0.045 315)",
+          "oklch(84% 0.045 315)",
+          "oklch(95% 0.045 315)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-surface-inset": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Recessed stage",
+        "tonalRamp": [
+          "oklch(15% 0.03 315)",
+          "oklch(26% 0.03 315)",
+          "oklch(38% 0.03 315)",
+          "oklch(49% 0.03 315)",
+          "oklch(61% 0.03 315)",
+          "oklch(72% 0.03 315)",
+          "oklch(84% 0.03 315)",
+          "oklch(95% 0.03 315)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-primary": {
+        "role": "primary",
+        "displayName": "Night Spectrum · Action accent",
+        "tonalRamp": [
+          "oklch(15% 0.18 120)",
+          "oklch(26% 0.18 120)",
+          "oklch(38% 0.18 120)",
+          "oklch(49% 0.18 120)",
+          "oklch(61% 0.18 120)",
+          "oklch(72% 0.18 120)",
+          "oklch(84% 0.18 120)",
+          "oklch(95% 0.18 120)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-primary-foreground": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Action ink",
+        "tonalRamp": [
+          "oklch(15% 0.035 315)",
+          "oklch(26% 0.035 315)",
+          "oklch(38% 0.035 315)",
+          "oklch(49% 0.035 315)",
+          "oklch(61% 0.035 315)",
+          "oklch(72% 0.035 315)",
+          "oklch(84% 0.035 315)",
+          "oklch(95% 0.035 315)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-accent": {
+        "role": "secondary",
+        "displayName": "Night Spectrum · Illustration accent",
+        "tonalRamp": [
+          "oklch(15% 0.17 250)",
+          "oklch(26% 0.17 250)",
+          "oklch(38% 0.17 250)",
+          "oklch(49% 0.17 250)",
+          "oklch(61% 0.17 250)",
+          "oklch(72% 0.17 250)",
+          "oklch(84% 0.17 250)",
+          "oklch(95% 0.17 250)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      },
+      "study-night-prototype-poster-ink": {
+        "role": "neutral",
+        "displayName": "Night Spectrum · Poster ink",
+        "tonalRamp": [
+          "oklch(15% 0.025 305)",
+          "oklch(26% 0.025 305)",
+          "oklch(38% 0.025 305)",
+          "oklch(49% 0.025 305)",
+          "oklch(61% 0.025 305)",
+          "oklch(72% 0.025 305)",
+          "oklch(84% 0.025 305)",
+          "oklch(95% 0.025 305)"
+        ],
+        "status": "local-proposal-unapproved",
+        "source": "synced-flow.config.mjs",
+        "tonalRampPurpose": "Panel swatch exploration only; synthesized in OKLCH and not a shipped palette scale."
+      }
+    },
+    "typographyMeta": {
+      "default-body": {
+        "displayName": "default body",
+        "purpose": "Current shared example body typography."
+      },
+      "study-display": {
+        "displayName": "study display",
+        "purpose": "Local gallery study only; no shared font adoption approved."
+      },
+      "study-headline": {
+        "displayName": "study headline",
+        "purpose": "Local gallery study only; no shared font adoption approved."
+      },
+      "study-title": {
+        "displayName": "study title",
+        "purpose": "Local gallery study only; no shared font adoption approved."
+      },
+      "study-body": {
+        "displayName": "study body",
+        "purpose": "Local gallery study only; no shared font adoption approved."
+      },
+      "study-label": {
+        "displayName": "study label",
+        "purpose": "Local gallery study only; no shared font adoption approved."
+      },
+      "code": {
+        "displayName": "code",
+        "purpose": "Existing code stack, used in copyable integration blocks."
+      }
+    },
+    "shadows": [
+      {
+        "name": "flow-control-ambient",
+        "value": "0 0.125rem 0.375rem oklch(0% 0 0 / 0.08)",
+        "purpose": "Inherited Flow primary-button shadow; not a local card elevation system."
+      },
+      {
+        "name": "study-card-focus",
+        "value": "0 0 0 0.22rem var(--sf-colour-primary-soft-border)",
+        "purpose": "Local recipe-link keyboard focus."
+      },
+      {
+        "name": "flow-button-focus",
+        "value": "0 0 0 0.25rem color-mix(in oklch, var(--sf-colour-ring) 22%, transparent)",
+        "purpose": "Inherited Flow button keyboard focus."
+      }
+    ],
+    "motion": [
+      {
+        "name": "flow-fast",
+        "value": "150ms",
+        "purpose": "Inherited input border and surface transitions."
+      },
+      {
+        "name": "flow-normal",
+        "value": "220ms",
+        "purpose": "Inherited Flow button state transitions."
+      },
+      {
+        "name": "flow-standard",
+        "value": "cubic-bezier(.2, 0, 0, 1)",
+        "purpose": "Inherited Flow control easing."
+      },
+      {
+        "name": "reduced-transition",
+        "value": "0.01ms",
+        "purpose": "Local and inherited transition reduction under system prefers-reduced-motion; recipe runtime remains governed by its own contract."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "study-three-columns",
+        "value": "72rem"
+      },
+      {
+        "name": "study-two-columns-and-stacked-tools",
+        "value": "54rem"
+      },
+      {
+        "name": "study-single-column",
+        "value": "40rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Inherited Flow primary control, used for Replay in the local study; colours follow the active host palette.",
+      "html": "<button class=\"ds-button\" type=\"button\">Replay</button>",
+      "css": ".ds-button { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); align-items: center; background: var(--sf-colour-primary, oklch(68% 0.1 181)); border: 1px solid color-mix(in oklch, var(--sf-colour-primary, oklch(68% 0.1 181)) 84%, black); border-radius: var(--sf-button-radius, .5rem); box-shadow: var(--sf-shadow-sm, 0 .125rem .375rem oklch(0% 0 0 / .08)); color: var(--sf-colour-primary-foreground, oklch(16% 0.025 255)); display: inline-flex; font-size: var(--sf-step--1, clamp(0.8333rem, 0.8129rem + 0.0907vw, 0.9rem)); font-weight: 700; justify-content: center; min-block-size: var(--sf-button-block-size, 2.625rem); padding: .625rem var(--sf-space-s, 1rem); text-decoration: none; transition: background-color 220ms cubic-bezier(.2,0,0,1), transform 220ms cubic-bezier(.2,0,0,1); } .ds-button:hover { background: var(--sf-colour-primary-hover, oklch(74% 0.1 181)); transform: translateY(-.0625rem); } .ds-button:focus-visible { outline: .125rem solid var(--sf-colour-ring, oklch(68% 0.1 181)); outline-offset: .2rem; box-shadow: 0 0 0 .25rem color-mix(in oklch, var(--sf-colour-ring, oklch(68% 0.1 181)) 22%, transparent); } .ds-button:disabled { opacity: .55; pointer-events: none; } @media(prefers-reduced-motion: reduce) { .ds-button { transition-duration: .01ms; } .ds-button:hover { transform: none; } }"
+    },
+    {
+      "name": "Outline button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Inherited Flow outline control for opening the stage and copying code.",
+      "html": "<button class=\"ds-button ds-button-outline\" type=\"button\">Copy markup</button>",
+      "css": ".ds-button { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); align-items: center; background: var(--sf-colour-primary, oklch(68% 0.1 181)); border: 1px solid color-mix(in oklch, var(--sf-colour-primary, oklch(68% 0.1 181)) 84%, black); border-radius: var(--sf-button-radius, .5rem); box-shadow: var(--sf-shadow-sm, 0 .125rem .375rem oklch(0% 0 0 / .08)); color: var(--sf-colour-primary-foreground, oklch(16% 0.025 255)); display: inline-flex; font-size: var(--sf-step--1, clamp(0.8333rem, 0.8129rem + 0.0907vw, 0.9rem)); font-weight: 700; justify-content: center; min-block-size: var(--sf-button-block-size, 2.625rem); padding: .625rem var(--sf-space-s, 1rem); text-decoration: none; transition: background-color 220ms cubic-bezier(.2,0,0,1), transform 220ms cubic-bezier(.2,0,0,1); } .ds-button:hover { background: var(--sf-colour-primary-hover, oklch(74% 0.1 181)); transform: translateY(-.0625rem); } .ds-button:focus-visible { outline: .125rem solid var(--sf-colour-ring, oklch(68% 0.1 181)); outline-offset: .2rem; box-shadow: 0 0 0 .25rem color-mix(in oklch, var(--sf-colour-ring, oklch(68% 0.1 181)) 22%, transparent); } .ds-button:disabled { opacity: .55; pointer-events: none; } @media(prefers-reduced-motion: reduce) { .ds-button { transition-duration: .01ms; } .ds-button:hover { transform: none; } } .ds-button-outline { background: transparent; border-color: var(--sf-colour-border, oklch(100% 0 0 / 0.13)); box-shadow: none; color: var(--sf-colour-foreground, oklch(96% 0.012 82)); } .ds-button-outline:hover { background: var(--sf-colour-surface-alt, oklch(96% 0.012 82)); }"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A real labelled field with the local study placeholder treatment and inherited Flow focus state.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Find a motion</span><input class=\"ds-input\" type=\"search\" placeholder=\"Search reveal, pointer, route…\"></label>",
+      "css": ".ds-field { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); display:grid; gap:var(--sf-space-2xs,.5rem); } .ds-label { color:var(--sf-colour-muted, oklch(70% 0.018 240)); font-size:var(--sf-step--1,clamp(0.8333rem, 0.8129rem + 0.0907vw, 0.9rem)); font-weight:700; } .ds-input { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); background:var(--sf-colour-surface, oklch(20% 0.027 252)); border:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13)); border-radius:var(--sf-input-radius,.5rem); color:var(--sf-colour-foreground, oklch(96% 0.012 82)); min-block-size:var(--sf-input-block-size,2.625rem); padding-inline:var(--sf-space-s,1rem); transition:border-color 150ms cubic-bezier(.2,0,0,1); } .ds-input::placeholder { color:var(--sf-colour-placeholder,oklch(70% 0.018 240)); opacity:1; } .ds-input:hover { border-color:var(--sf-colour-border-strong, oklch(0% 0 0 / 0.16)); } .ds-input:focus-visible { border-color:var(--sf-colour-ring, oklch(68% 0.1 181)); outline:.125rem solid color-mix(in oklch,var(--sf-colour-ring, oklch(68% 0.1 181)) 24%,transparent); outline-offset:0; box-shadow:0 0 0 .25rem color-mix(in oklch,var(--sf-colour-ring, oklch(68% 0.1 181)) 18%,transparent); } @media(prefers-reduced-motion:reduce){ .ds-input { transition-duration:.01ms; } }"
+    },
+    {
+      "name": "Local header navigation",
+      "kind": "nav",
+      "description": "Prototype context and a route back to the incumbent gallery; the compact label recedes on small screens.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Gallery navigation\"><a class=\"ds-wordmark\" href=\"#\">Synced Motion</a><span class=\"ds-context\">Visual atlas · local prototype</span><a class=\"ds-link\" href=\"#current\">Current gallery</a></nav>",
+      "css": ".ds-nav { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); align-items:center; border-block-end:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13)); color:var(--sf-colour-foreground, oklch(96% 0.012 82)); display:grid; gap:var(--sf-space-s,1rem); grid-template-columns:auto minmax(0,1fr) auto; min-block-size:4rem; padding:var(--sf-space-xs,.75rem) var(--sf-space-s-l,1rem); } .ds-wordmark { color:inherit; font-family:var(--sf-font-display,'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); font-size:var(--sf-step-2,1.44rem); font-weight:780; letter-spacing:-.035em; text-decoration:none; } .ds-context { color:var(--sf-colour-muted, oklch(70% 0.018 240)); justify-self:center; } .ds-link { color:var(--sf-colour-primary, oklch(68% 0.1 181)); text-decoration:none; } .ds-link:hover { color:var(--sf-colour-link-hover, oklch(74% 0.1 181)); } .ds-nav a:focus-visible { outline: .125rem solid var(--sf-colour-ring, oklch(68% 0.1 181)); outline-offset: .2rem; } @media(max-width:40rem){ .ds-nav {grid-template-columns:minmax(0,1fr) auto; min-block-size:3.25rem;} .ds-context {display:none;} }"
+    },
+    {
+      "name": "Family chip",
+      "kind": "chip",
+      "refersTo": "study-family-chip",
+      "description": "Local native filter button. aria-pressed expresses the selected family.",
+      "html": "<div class=\"ds-chip-group\" role=\"group\" aria-label=\"Families\"><button class=\"ds-chip\" aria-pressed=\"true\" type=\"button\">All 60</button><button class=\"ds-chip\" aria-pressed=\"false\" type=\"button\">Reveals Entrances</button></div>",
+      "css": ".ds-chip-group { display:flex; gap:var(--sf-space-2xs,.5rem); overflow-x:auto; padding:.2rem; } .ds-chip { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); background:transparent; border:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13)); border-radius:var(--sf-radius-full,999rem); color:var(--sf-colour-foreground, oklch(96% 0.012 82)); cursor:pointer; flex:0 0 auto; min-block-size:2.6rem; padding-inline:var(--sf-space-s,1rem); } .ds-chip:is(:hover,:focus-visible){border-color:var(--sf-colour-primary, oklch(68% 0.1 181));} .ds-chip:focus-visible{outline:.16rem solid var(--sf-colour-ring, oklch(68% 0.1 181));outline-offset:.14rem;} .ds-chip[aria-pressed='true']{background:var(--sf-colour-primary, oklch(68% 0.1 181));border-color:var(--sf-colour-primary, oklch(68% 0.1 181));color:var(--sf-colour-primary-foreground, oklch(16% 0.025 255));}"
+    },
+    {
+      "name": "Illustrated recipe card",
+      "kind": "card",
+      "refersTo": "study-recipe-card-paper",
+      "description": "Local link-card geometry with a static recipe illustration. The Paper entry in frontmatter is a scoped initial specimen; rendered colours bind to the active host palette.",
+      "html": "<a class=\"ds-card\" href=\"#recipe\"><div class=\"ds-poster\" aria-hidden=\"true\"><span class=\"ds-story\"><i></i><b>Reveal rise</b><svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 20V5M6 11l6-6 6 6\"/></svg></span></div><span class=\"ds-card-body\"><span class=\"ds-card-meta\">Reveals Entrances · low</span><h2>Reveal rise</h2><p>Reveal an element as it enters the viewport.</p><strong>Open live preview</strong></span></a>",
+      "css": ".ds-card { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); background:var(--sf-colour-surface, oklch(20% 0.027 252));border:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13));border-radius:var(--sf-radius-lg,.75rem);color:var(--sf-colour-foreground, oklch(96% 0.012 82));display:grid;max-inline-size:24rem;overflow:clip;text-decoration:none;} .ds-card:is(:hover,:focus-visible){border-color:var(--sf-colour-primary, oklch(68% 0.1 181));outline:none;} .ds-card:focus-visible{box-shadow:0 0 0 .22rem var(--sf-colour-primary-soft-border, oklch(68% 0.1 181 / 0.32));} .ds-poster{aspect-ratio:4/3;background:var(--sf-colour-surface-inset, oklch(13% 0.026 256));border-block-end:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13));color:var(--sf-colour-prototype-poster-ink,oklch(96% 0.012 82));display:grid;padding:var(--sf-space-s,1rem);place-items:center;position:relative;} .ds-story{align-items:end;border:.14rem solid currentColor;display:grid;gap:var(--sf-space-xs,.75rem);grid-template-columns:1fr auto;inline-size:86%;min-block-size:9rem;padding:var(--sf-space-s,1rem);position:relative;} .ds-story i{background:var(--sf-colour-categorical-1, oklch(68% 0.1 181));block-size:42%;inline-size:100%;inset:auto 0 0;opacity:.8;position:absolute;} .ds-story b,.ds-arrow{z-index:1;} .ds-story b{font-size:var(--sf-step-1,1.2rem);max-inline-size:9ch;} .ds-arrow{block-size:1.5rem;inline-size:1.5rem;} .ds-card-body{display:grid;gap:var(--sf-space-xs,.75rem);min-block-size:10rem;padding:var(--sf-space-s,1rem);} .ds-card-meta,.ds-card p{color:var(--sf-colour-muted, oklch(70% 0.018 240));} .ds-card-meta{font-size:var(--sf-step--1,.8333rem);} .ds-card h2{font-family:var(--sf-font-display,'Archivo Prototype', ui-sans-serif, system-ui, sans-serif);font-size:var(--sf-step-1,1.2rem);line-height:1.05;margin:0;} .ds-card p{margin:0;} .ds-card strong{color:var(--sf-colour-link, oklch(68% 0.1 181));font-weight:700;margin-block-start:auto;} @media(max-width:40rem){.ds-poster{aspect-ratio:16/9;}.ds-card-body{min-block-size:0;}}"
+    },
+    {
+      "name": "Contract disclosure",
+      "kind": "custom",
+      "description": "Local native details control; the panel example supplies hover and inherited keyboard-focus treatment without JavaScript.",
+      "html": "<details class=\"ds-disclosure\"><summary>Accessibility and contract</summary><p>Content stays readable with reduced motion.</p></details>",
+      "css": ".ds-disclosure{font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); background:var(--sf-colour-surface, oklch(20% 0.027 252));border:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13));border-radius:var(--sf-radius-lg,.75rem);color:var(--sf-colour-foreground, oklch(96% 0.012 82));padding:var(--sf-space-s,1rem);} .ds-disclosure summary{cursor:pointer;font-weight:750;} .ds-disclosure summary:hover{color:inherit;} .ds-disclosure summary:focus-visible{outline: .125rem solid var(--sf-colour-ring, oklch(68% 0.1 181)); outline-offset: .2rem;} .ds-disclosure p{margin-block-start:var(--sf-space-s,1rem);}"
+    },
+    {
+      "name": "Live-stage shell",
+      "kind": "custom",
+      "refersTo": "study-live-stage-paper",
+      "description": "Local stage container. This static panel snippet documents its appearance; production recipe execution remains in the real preview iframe.",
+      "html": "<section class=\"ds-stage-shell\"><div class=\"ds-stage-toolbar\"><p>Live preview ready.</p><button class=\"ds-button\" type=\"button\">Replay</button></div><div class=\"ds-stage-content\">Selected production fixture</div></section>",
+      "css": ".ds-button { font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); align-items: center; background: var(--sf-colour-primary, oklch(68% 0.1 181)); border: 1px solid color-mix(in oklch, var(--sf-colour-primary, oklch(68% 0.1 181)) 84%, black); border-radius: var(--sf-button-radius, .5rem); box-shadow: var(--sf-shadow-sm, 0 .125rem .375rem oklch(0% 0 0 / .08)); color: var(--sf-colour-primary-foreground, oklch(16% 0.025 255)); display: inline-flex; font-size: var(--sf-step--1, clamp(0.8333rem, 0.8129rem + 0.0907vw, 0.9rem)); font-weight: 700; justify-content: center; min-block-size: var(--sf-button-block-size, 2.625rem); padding: .625rem var(--sf-space-s, 1rem); text-decoration: none; transition: background-color 220ms cubic-bezier(.2,0,0,1), transform 220ms cubic-bezier(.2,0,0,1); } .ds-button:hover { background: var(--sf-colour-primary-hover, oklch(74% 0.1 181)); transform: translateY(-.0625rem); } .ds-button:focus-visible { outline: .125rem solid var(--sf-colour-ring, oklch(68% 0.1 181)); outline-offset: .2rem; box-shadow: 0 0 0 .25rem color-mix(in oklch, var(--sf-colour-ring, oklch(68% 0.1 181)) 22%, transparent); } .ds-button:disabled { opacity: .55; pointer-events: none; } @media(prefers-reduced-motion: reduce) { .ds-button { transition-duration: .01ms; } .ds-button:hover { transform: none; } } .ds-stage-shell{font-family: var(--sf-font-sans, 'Archivo Prototype', ui-sans-serif, system-ui, sans-serif); background:var(--sf-colour-surface-inset, oklch(13% 0.026 256));border:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13));border-radius:var(--sf-radius-xl,1rem);color:var(--sf-colour-foreground, oklch(96% 0.012 82));overflow:hidden;} .ds-stage-toolbar{align-items:center;background:var(--sf-colour-surface, oklch(20% 0.027 252));border-block-end:1px solid var(--sf-colour-border, oklch(100% 0 0 / 0.13));display:flex;flex-wrap:wrap;gap:var(--sf-space-xs,.75rem);justify-content:space-between;padding:var(--sf-space-xs,.75rem) var(--sf-space-s,1rem);} .ds-stage-toolbar p{color:var(--sf-colour-muted, oklch(70% 0.018 240));margin:0;} .ds-stage-content{display:grid;min-block-size:16rem;padding:var(--sf-space-l,2rem);place-items:center;color:var(--sf-colour-prototype-poster-ink,oklch(96% 0.012 82));}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Studio Sample Board (local gallery study)",
+    "overview": "Synced Motion is an animation package; its shared example UI is currently a dark technical theme with teal actions, warm neutral text, and amber accents. This document records that incumbent system and a separate, implemented local gallery study. It does not approve a new company palette or replace the current showcase or gallery.\n\nThe local study is a flat studio sample board: sturdy Archivo type, geometric recipe illustrations, quiet separators, and visibly distinct interactive states. Paper Lab is the initial display setting; Signal Studio and Night Spectrum are equally provisional alternatives. The reusable form and interaction rules below describe the code at example/gallery-prototype/, and apply only there until Scott approves a wider adoption.",
+    "keyCharacteristics": [
+      "A preserved incumbent dark theme and three explicitly scoped palette proposals.",
+      "Flow primitives and semantic tokens own appearance; Motion owns orchestration.",
+      "Flat illustrated samples, readable type, native controls, and visible keyboard focus."
+    ],
+    "rules": [
+      {
+        "name": "The Palette Boundary Rule",
+        "body": "Keep default-* tokens on existing surfaces. study-* tokens describe the local proposal only; changing the production palette requires a separate decision.",
+        "section": "colors"
+      },
+      {
+        "name": "The Semantic Seam Rule",
+        "body": "Use the active Flow colour roles and final states. Motion recipes do not choose colours, fonts, spacing, or layout.",
+        "section": "colors"
+      },
+      {
+        "name": "The Working Face Rule",
+        "body": "The local study uses the licensed, self-hosted Archivo file for display and body; code retains the monospace stack. Its fallback stack preserves readable content while the font loads.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sample Rule",
+        "body": "The local study separates samples with tone and strokes. Focus rings communicate interaction; illustrated offsets communicate a recipe concept rather than physical elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep palette definitions and prototype font choices in synced-flow.config.mjs; regenerate the scoped palette sheet through npm run prototype:palettes.",
+      "Do use Flow primitives and the existing fluid spacing scale before adding local CSS.",
+      "Do keep illustrations labelled as illustrations and reserve actual motion for the selected live stage.",
+      "Do retain native links, buttons, labels, details, visible focus, reduced motion, and runtime cleanup."
+    ],
+    "donts": [
+      "Don't apply the gallery study's colours or Archivo face to the current showcase or gallery as an implied brand decision.",
+      "Don't make Synced Flow a dependency of the Motion package or let recipe code write visual styling.",
+      "Don't turn a fixture's decorative geometry, inherited showcase eyebrow, or system display fallback into a reusable rule for new surfaces.",
+      "Don't substitute a static illustration for the production recipe preview or mount all recipe runtimes while browsing."
+    ]
+  }
+}
