@@ -20,9 +20,9 @@
       </header>
       <main id="gallery-main" class="sf-container sf-container--wide motion-gallery-main">
         <section class="sf-stack motion-gallery-intro" aria-labelledby="gallery-title">
-          <p class="sf-kicker">Local recipe laboratory</p>
+          <p class="sf-kicker">Synced Motion recipes</p>
           <h1 id="gallery-title" class="sf-text-h1">Compose motion from a system, not snippets.</h1>
-          <p class="sf-text-lead sf-text-muted">Search the production catalog, inspect its contract, tune bounded parameters, and run one isolated recipe at a time.</p>
+          <p class="sf-text-lead sf-text-muted">Each Synced Motion recipe combines markup, a GSAP animation and a reduced-motion fallback. Search the catalogue, adjust the settings and run one isolated recipe at a time.</p>
           <a class="motion-gallery-featured sf-link-plain" href="../examples/">
             <span class="sf-kicker">Start with the finished experience</span>
             <strong>See recipes working together across three complete sites.</strong>
@@ -68,6 +68,21 @@
       </main>
     </div>
     <noscript><div class="sf-alert">The catalog needs JavaScript for filtering and previews. Read <code>docs/RECIPES.md</code> in this project, or run <code>synced-motion catalog --json</code> locally for the complete recipe contract.</div></noscript>
+    <!-- open-projects -->
+<nav class="project-directory" aria-label="Open source projects">
+  <a href="https://syncedco.com/open-source"><strong>Synced Open Source</strong></a>
+  <a href="https://syncedco.com/open-source#flow">Synced Flow</a>
+  <a href="https://syncedco.com/open-source#sans">Synced Sans</a>
+  <a href="https://syncedco.com/open-source#motion">Synced Motion</a>
+</nav>
+<style>
+.project-directory{background:#001139;color:#ffffff;display:flex;align-items:center;gap:.7rem 1.6rem;flex-wrap:wrap;margin:1.75rem auto 0;padding:1.35rem 5%;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);line-height:1.5;font-size:1rem}
+.project-directory a{color:inherit;margin:0;text-decoration:underline;text-underline-offset:.23em}
+.project-directory a:first-child{margin-inline-end:auto;color:#f3b01d}
+.project-directory a:hover{text-decoration-thickness:.18em}
+.project-directory a:focus-visible{outline:.125rem solid #f3b01d;outline-offset:.1875rem}
+</style>
+    <!-- /open-projects -->
     <script type="module" src="./main.js"></script>
   </body>
 </html>

@@ -8,6 +8,12 @@ import {
 } from '../../src/index.js'
 import { restoreRecipeLinkFocus } from './gallery-state.js'
 
+function showStatus(status, message, tone) {
+  if (!status) return
+  status.dataset.tone = tone
+  status.textContent = message
+}
+
 const registry = createBuiltinMotionRegistry()
 const inspector = createMotionInspector({ registry })
 const recipes = inspector.catalog.recipes
@@ -137,16 +143,16 @@ function updatePreview() {
   const standalone = document.querySelector('#standalone-preview')
   if (standalone && snapshot.recipe) standalone.href = previewUrl(snapshot, true)
   const status = document.querySelector('#preview-status')
-  if (status) status.textContent = 'Preview mounting…'
+  showStatus(status, 'Preview mounting…', 'info')
 }
 
 async function copy(value) {
   const status = document.querySelector('#preview-status')
   try {
     await navigator.clipboard.writeText(value)
-    if (status) status.textContent = 'Copied to clipboard.'
+    showStatus(status, 'Copied to clipboard.', 'success')
   } catch {
-    if (status) status.textContent = 'Copy failed. Select the content manually.'
+    showStatus(status, 'Copy failed. Select the content manually.', 'danger')
   }
 }
 
@@ -198,7 +204,10 @@ elements.inspector.addEventListener('change', (event) => {
 window.addEventListener('message', (event) => {
   if (event.origin !== location.origin || event.data?.source !== 'synced-motion-preview') return
   const status = document.querySelector('#preview-status')
-  if (status) status.textContent = event.data.message
+  const report = event.data.diagnostics
+  const tone = !report || report.errors.length ? 'danger'
+    : report.skipped.length || !report.mounted.length ? 'warning' : 'success'
+  showStatus(status, event.data.message, tone)
 })
 window.addEventListener('popstate', () => { syncFiltersFromUrl(); selectFromUrl() })
 

@@ -332,3 +332,15 @@ needs. It is not a hosted visual editor, a CMS, or a hosting product.
 ## Licence
 
 MIT © SyncedCo Limited. Maintained by [SyncedCo](https://syncedco.com).
+
+<!-- project-links -->
+## [Synced Open Source](https://syncedco.com/open-source)
+
+Try the same three-step example with a fluid layout, a variable typeface and optional animation. Each tool works independently.
+
+[Synced Flow](https://syncedco.com/open-source#flow) · [Synced Sans](https://syncedco.com/open-source#sans) · [Synced Motion](https://syncedco.com/open-source#motion)
+<!-- /project-links -->
+
+## Gallery discovery
+
+Run `npm run gallery:build` to include the gallery’s public page guide, social card, canonical links, sitemap and browser search. The canonical project directory comes from the package homepage. Set `GALLERY_URL` to the HTTPS directory including its trailing slash for a different host and set `GALLERY_BASE` for Vite assets. With a shared GitHub Pages domain, the organisation controls the root robots file. The project sitemap is at `sitemap.xml` under the project path. Individual fictional examples and the embedded preview remain unlisted.

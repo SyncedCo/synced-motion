@@ -109,7 +109,7 @@
     "size:check": "node scripts/check-size.mjs",
     "docs:build": "node scripts/build-docs.mjs",
     "docs:check": "node scripts/build-docs.mjs --check",
-    "gallery:build": "vite build --config example/gallery/vite.config.js",
+    "gallery:build": "vite build --config example/gallery/vite.config.js && node scripts/gallery-search.mjs",
     "check": "npm run flow:check && npm run flow:lint && npm run flow:doctor && npm run units:check && npm run test && npm run build && npm run types:check && npm run size:check && npm run docs:check && npm run motion:validate && npm run motion:doctor && npm run mcp:check",
     "pack:check": "node scripts/check-package.mjs"
   },
@@ -165,6 +165,7 @@
     "axe-core": "^4.12.1",
     "gsap": "^3.15.0",
     "jsdom": "^29.1.1",
+    "parse5": "8.0.1",
     "react": "^19.2.7",
     "tsup": "^8.5.1",
     "typescript": "5.7.3",

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A cinematic showcase built with Synced Motion" />
+    <meta name="description" content="Synced Motion is a GSAP animation library for accessible scroll effects, page transitions and interactive controls. Explore examples and copy recipe markup." />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%2350998f%22/></svg>" />
     <title>Synced Motion — Build sites that move</title>
   </head>
@@ -49,7 +49,7 @@
             Build sites<br />that move people.
           </h1>
           <div class="hero__footer" data-motion-reveal="up" data-motion-delay="0.25">
-            <p>Semantic motion patterns for cinematic, engaging websites—without opaque runtime debt.</p>
+            <p>Synced Motion is a GSAP library for scroll effects, interactive controls and page transitions. Each recipe supports reduced motion.</p>
             <a class="round-link" href="#motion-language">Scroll to explore <span>↓</span></a>
           </div>
         </div>
@@ -299,9 +299,24 @@
     </main>
 
     <footer class="footer">
-      <span>SYNCED MOTION</span><span>No jQuery. No opaque runtime.</span>
+      <span>SYNCED MOTION</span><span>Accessible animation for the web</span>
     </footer>
 
+    <!-- open-projects -->
+<nav class="project-directory" aria-label="Open source projects">
+  <a href="https://syncedco.com/open-source"><strong>Synced Open Source</strong></a>
+  <a href="https://syncedco.com/open-source#flow">Synced Flow</a>
+  <a href="https://syncedco.com/open-source#sans">Synced Sans</a>
+  <a href="https://syncedco.com/open-source#motion">Synced Motion</a>
+</nav>
+<style>
+.project-directory{background:#001139;color:#ffffff;display:flex;align-items:center;gap:.7rem 1.6rem;flex-wrap:wrap;margin:1.75rem auto 0;padding:1.35rem 5%;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);line-height:1.5;font-size:1rem}
+.project-directory a{color:inherit;margin:0;text-decoration:underline;text-underline-offset:.23em}
+.project-directory a:first-child{margin-inline-end:auto;color:#f3b01d}
+.project-directory a:hover{text-decoration-thickness:.18em}
+.project-directory a:focus-visible{outline:.125rem solid #f3b01d;outline-offset:.1875rem}
+</style>
+    <!-- /open-projects -->
     <script type="module" src="/main.js"></script>
   </body>
 </html>

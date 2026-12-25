@@ -281,7 +281,7 @@ button { color: inherit; }
 }
 }
 
-/* Keep the last example readable with reduced motion or scripting disabled. */
+/* Keep the last example readable on the way to the project directory. */
 @media (prefers-reduced-motion: reduce), (scripting: none) {
   .media-expand { block-size: auto; }
   .media-expand__sticky { block-size: clamp(16rem, 48svh, 34rem); position: relative; }
