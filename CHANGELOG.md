@@ -15,6 +15,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Bundle budgets** in `scripts/check-size.mjs` are part of the contract. They
   are raised deliberately, never quietly.
 
+## [0.3.1](https://github.com/SyncedCo/synced-motion/compare/v0.3.0...v0.3.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* improve gallery feedback and public discovery ([2c45138](https://github.com/SyncedCo/synced-motion/commit/2c45138e92137b7085c463576bd995e701e9fb00))
+
 ## [0.3.0](https://github.com/SyncedCo/synced-motion/compare/v0.2.0...v0.3.0) (2026-12-19)
 
 
